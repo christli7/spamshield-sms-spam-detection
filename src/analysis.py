@@ -119,7 +119,8 @@ def val_loss_overview(exps, path, title):
     ax.set_xlabel("epoch")
     ax.set_ylabel("validation BCE loss")
     ax.set_title(title, loc="left")
-    ax.set_ylim(0, 0.45)
+    ax.set_ylim(0, 0.56)
+    ax.set_xticks(range(0, 21, 2))
     ax.legend(fontsize=8, ncol=2)
     fig.tight_layout()
     fig.savefig(path)
@@ -168,25 +169,27 @@ def summary_table(runs: pd.DataFrame, classical: dict) -> pd.DataFrame:
     return df
 
 
-def f1_bars(summary: pd.DataFrame):
+def f1_bars(summary: pd.DataFrame, deployed: str | None = None):
     df = summary[summary.exp != "R0"].copy()
     r0 = summary[summary.exp == "R0"].iloc[0]
-    fig, ax = plt.subplots(figsize=(7.2, 2.8))
+    lo, hi = 0.88, 0.985
+    fig, ax = plt.subplots(figsize=(7.2, 3.0))
     y = np.arange(len(df))
-    best_exp = df.loc[df.val_f1.idxmax(), "exp"]
-    colors = [BLUE if e == best_exp else "#9dc8f7" for e in df.exp]
-    colors = [INK2 if e == "B" else c for e, c in zip(df.exp, colors)]
-    ax.barh(y, df.test_f1, xerr=df.test_f1_std, color=colors, height=0.62,
-            error_kw={"ecolor": INK, "lw": 1, "capsize": 2})
+    colors = [BLUE if e == deployed else (INK2 if e == "B" else "#9dc8f7") for e in df.exp]
+    vals = df.test_f1.clip(lower=lo)
+    ax.barh(y, vals - lo, left=lo, xerr=df.test_f1_std.where(df.test_f1 > lo), color=colors,
+            height=0.62, error_kw={"ecolor": INK, "lw": 1, "capsize": 2})
     ax.axvline(r0.test_f1, color=ORANGE, lw=1.5, ls="--")
-    ax.text(r0.test_f1 + 0.003, len(df) - 0.4, "TF-IDF + LR", color=INK2, fontsize=8)
-    for yi, (m, s) in enumerate(zip(df.test_f1, df.test_f1_std)):
-        ax.text(max(m + s, 0) + 0.006, yi, f"{m:.3f}", va="center", fontsize=7.5, color=INK)
-    ax.set_yticks(y, [SHORT[e] for e in df.exp])
+    ax.text(r0.test_f1 + 0.001, -0.75, f"TF-IDF + LR ({r0.test_f1:.3f})", color=INK2, fontsize=8)
+    for yi, (e, m) in enumerate(zip(df.exp, df.test_f1)):
+        txt = f"{m:.3f}" if m > lo else f"{m:.3f}  (never left the all-ham solution)"
+        ax.text(lo + 0.0015, yi, txt, va="center", fontsize=7.5,
+                color="white" if e in (deployed, "B") and m > lo else INK)
+    ax.set_yticks(y, [SHORT[e] + (" (deployed)" if e == deployed else "") for e in df.exp])
     ax.invert_yaxis()
-    lo = max(0.0, np.floor((df.test_f1 - df.test_f1_std).min() * 20) / 20 - 0.05)
-    ax.set_xlim(lo, 1.0)
-    ax.set_xlabel("test F1 for the spam class (mean ± std over 3 seeds)")
+    ax.set_ylim(len(df) - 0.4, -1.1)
+    ax.set_xlim(lo, hi)
+    ax.set_xlabel("test F1 for the spam class (mean ± std over 3 seeds; axis starts at 0.88)")
     ax.grid(axis="y", visible=False)
     fig.tight_layout()
     fig.savefig(PLOTS / "test_f1_comparison.png")
@@ -194,22 +197,25 @@ def f1_bars(summary: pd.DataFrame):
 
 
 def robustness_plot(exps):
+    """Recall and F1 of each model as obfuscation severity grows (mean over seeds)."""
     rob = pd.read_csv(RES / "robustness_runs.csv")
-    agg = rob.groupby(["exp", "condition"]).f1.agg(["mean", "std"]).reset_index()
-    agg.to_csv(RES / "robustness_summary.csv", index=False)
-    conds = ["clean", "leet", "typo", "mixed"]
-    colors = [BLUE, ORANGE, AQUA, YELLOW]
-    fig, ax = plt.subplots(figsize=(7.2, 2.7))
-    w = 0.2
-    x = np.arange(len(exps))
-    for i, (cnd, c) in enumerate(zip(conds, colors)):
-        vals = [agg[(agg.exp == e) & (agg.condition == cnd)]["mean"].iloc[0] for e in exps]
-        ax.bar(x + (i - 1.5) * w, vals, w * 0.92, color=c, label=cnd)
-    ax.set_xticks(x, [SHORT[e] for e in exps], fontsize=8)
-    ax.set_ylabel("test F1 (spam)")
-    ax.set_ylim(0.5, 1.0)
-    ax.legend(ncol=4, fontsize=8, loc="upper center", bbox_to_anchor=(0.5, 1.13))
-    ax.grid(axis="x", visible=False)
+    agg = rob.groupby(["exp", "condition"])[["f1", "recall", "precision", "fpr"]].agg(["mean", "std"])
+    agg.columns = [f"{a}_{b}" for a, b in agg.columns]
+    agg.reset_index().to_csv(RES / "robustness_summary.csv", index=False)
+    conds = ["clean", "mixed", "mixed_50", "mixed_100"]
+    labels = ["clean", "25%", "50%", "100%"]
+    colors = [BLUE, ORANGE, AQUA, YELLOW, MAGENTA, GREEN]
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.7))
+    for ax, metric, title in [(axes[0], "recall", "Recall (spam caught)"), (axes[1], "f1", "F1 (spam)")]:
+        for e, c in zip(exps, colors):
+            vals = [agg.loc[(e, k), f"{metric}_mean"] for k in conds]
+            ax.plot(range(4), vals, color=c, lw=2, marker="o", ms=4, label=SHORT[e])
+        ax.set_xticks(range(4), labels)
+        ax.set_xlabel("share of eligible words obfuscated")
+        ax.set_title(title, loc="left")
+    axes[0].set_ylim(0.84, 0.98)
+    axes[1].set_ylim(0.88, 0.98)
+    axes[1].legend(fontsize=7, loc="lower left", ncol=2)
     fig.tight_layout()
     fig.savefig(PLOTS / "robustness.png")
     plt.close(fig)
@@ -251,7 +257,7 @@ def main(final_exp: str | None = None):
     runs = pd.read_csv(RES / "runs.csv")
     classical = load_json(RES / "classical_baseline.json")
     summary = summary_table(runs, classical)
-    f1_bars(summary)
+    f1_bars(summary, final_exp)
     for exp in summary.exp:
         if exp != "R0":
             curves(exp)
@@ -270,7 +276,7 @@ def main(final_exp: str | None = None):
     plot_confusion(confusion_matrix(pred.y, (pred.prob >= 0.5).astype(int)),
                    "TF-IDF + LR", PLOTS / "confusion_R0.png")
     if (RES / "robustness_runs.csv").exists():
-        robustness_plot(["B", "E6", "E7", "E8", "E9", "R0"])
+        robustness_plot(["E2", "B", "E6", "E7", "E9", "R0"])
     print(summary[["exp", "val_f1", "test_f1", "test_f1_std", "test_precision", "test_recall",
                    "test_fpr", "best_epoch", "train_time_s", "params"]].round(4).to_string())
 

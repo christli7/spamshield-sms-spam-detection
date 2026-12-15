@@ -25,7 +25,7 @@ def main():
     ham = "Hey are we still on for dinner tonight? I'll be there around 7, can you book a table?"
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
-        page = browser.new_page(viewport={"width": 1280, "height": 1000}, device_scale_factor=1.5)
+        page = browser.new_page(viewport={"width": 1280, "height": 1500}, device_scale_factor=1.5)
         page.goto(URL)
         page.wait_for_selector("textarea", timeout=60000)
         wait_idle(page, 2500)

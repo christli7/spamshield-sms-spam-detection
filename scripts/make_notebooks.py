@@ -61,8 +61,13 @@ experiments = [
     ("md", "## Per-seed results"),
     ("code", "runs = pd.read_csv(f'{R}/runs.csv')\nruns.pivot(index='exp', columns='seed', values='test_f1').round(4)"),
     ("md", "## Robustness to obfuscation (test set perturbed with leetspeak / typos)"),
-    ("code", "pd.read_csv(f'{R}/robustness_summary.csv').pivot(index='exp', columns='condition', values='mean')"
-             "[['clean','leet','typo','mixed']].round(3)"),
+    ("code", "rob = pd.read_csv(f'{R}/robustness_summary.csv')\n"
+             "conds = ['clean','leet','typo','mixed','mixed_50','mixed_100']\n"
+             "display(rob.pivot(index='exp', columns='condition', values='f1_mean')[conds].round(3))\n"
+             "rob.pivot(index='exp', columns='condition', values='recall_mean')[conds].round(3)"),
+    ("md", "## Probe set (author-written modern messages, qualitative)"),
+    ("code", "p = pd.read_csv(f'{R}/probe_predictions.csv')\nfin = p[(p.exp=='E2') & (p.seed==42)]"
+             "[['category','y','prob','text']].round(3)\nfin"),
     ("md", "## Error analysis of the final model"),
     ("code", "pd.read_csv(f'{R}/error_analysis.csv')"),
 ]

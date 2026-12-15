@@ -1,7 +1,8 @@
 """Robustness and drift evaluation of trained checkpoints.
 
 1. Perturbed test set: the same 776 held-out messages after character-level
-   obfuscation (leetspeak, typos, both) applied to 25% of words. A fixed RNG seed
+   obfuscation (leetspeak, typos, both) applied to 25% of eligible words, plus
+   a severity sweep of the mixed noise at 50% and 100% of eligible words. A fixed RNG seed
    makes every model see identical perturbed text.
 2. Probe set: 24 author-written modern messages (data/probe) - qualitative only.
 3. Latency: single-message CPU inference time incl. tokenisation.
@@ -25,7 +26,7 @@ from .train import load_checkpoint
 from .utils import resolve, save_json
 
 PERTURBATIONS = {"clean": None, "leet": ("leet", 0.25), "typo": ("typo", 0.25),
-                 "mixed": ("mixed", 0.25)}
+                 "mixed": ("mixed", 0.25), "mixed_50": ("mixed", 0.5), "mixed_100": ("mixed", 1.0)}
 
 
 def perturbed_sets(test: pd.DataFrame, seed: int = 2026) -> dict[str, pd.DataFrame]:
