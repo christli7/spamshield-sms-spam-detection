@@ -1,0 +1,9 @@
+# Full environment for training, experiments and the app (Python 3.10+)
+torch>=2.2
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+matplotlib>=3.7
+joblib>=1.3
+streamlit>=1.35

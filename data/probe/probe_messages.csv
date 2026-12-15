@@ -1,0 +1,25 @@
+label,y,category,text
+spam,1,parcel delivery scam,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+spam,1,subscription phishing,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+spam,1,bank phishing,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+spam,1,family impersonation,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+spam,1,job scam,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+spam,1,account phishing,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+spam,1,toll scam,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+spam,1,prize scam,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+spam,1,crypto scam,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+spam,1,utility scam,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+spam,1,tax refund phishing,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+spam,1,SIM scam,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+ham,0,OTP / verification,Your verification code is 482913. Do not share this code with anyone.
+ham,0,ride-hailing notification,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+ham,0,appointment reminder,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+ham,0,personal chat,"Hey, are we still meeting at the library after class? I'll bring the notes"
+ham,0,shipping notification,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+ham,0,personal chat,"Mom said dinner is at 7 tonight, don't be late"
+ham,0,payment receipt,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+ham,0,personal chat,Can you send me the slides from today's lecture? I missed the last 20 minutes
+ham,0,personal chat,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+ham,0,travel notification,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+ham,0,personal chat,"The meeting has been moved to Room 305, see you at 2pm"
+ham,0,personal chat,"Thanks for the transfer, I received the money. Talk later"

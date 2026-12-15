@@ -1,0 +1,41 @@
+# Baseline configuration (experiment "B"). Every scenario in experiments.yaml
+# overrides exactly ONE group of settings from this file.
+seed: 42
+threads: 2
+
+data:
+  raw_path: data/raw/sms.tsv
+  processed_dir: data/processed
+  val_size: 0.15
+  test_size: 0.15
+  max_len: 64        # covers 98.9% of messages without truncation
+  min_freq: 2        # words seen once in training -> <unk>
+
+model:
+  arch: bilstm       # bilstm | textcnn | transformer
+  embed_dim: 100
+  dropout: 0.3
+  pretrained_embeddings: null   # e.g. data/external/glove-wiki-gigaword-100.gz
+  freeze_embeddings: false
+  bilstm:
+    hidden_dim: 64
+    num_layers: 1
+  textcnn:
+    num_filters: 100
+    kernel_sizes: [3, 4, 5]
+  transformer:
+    num_heads: 4
+    num_layers: 2
+    ff_dim: 256
+
+train:
+  optimizer: adam
+  lr: 0.001
+  momentum: 0.9      # only used by SGD
+  weight_decay: 0.0
+  batch_size: 32
+  epochs: 20
+  grad_clip: 1.0
+  class_weight: false
+  augment: false
+  threshold: 0.5

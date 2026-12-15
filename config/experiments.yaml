@@ -1,0 +1,42 @@
+# One variable changed per scenario; same train/val/test split for all.
+experiments:
+  B:
+    name: Baseline (BiLSTM, Adam 1e-3, bs 32, random emb.)
+    variable: none
+    overrides: {}
+  E1:
+    name: Lower learning rate (1e-4)
+    variable: learning rate
+    overrides: {train: {lr: 0.0001}}
+  E2:
+    name: Higher learning rate (1e-2)
+    variable: learning rate
+    overrides: {train: {lr: 0.01}}
+  E3:
+    name: Larger batch size (128)
+    variable: batch size
+    overrides: {train: {batch_size: 128}}
+  E4:
+    name: SGD + momentum 0.9 (lr 1e-3)
+    variable: optimizer
+    overrides: {train: {optimizer: sgd}}
+  E5:
+    name: Class-weighted loss
+    variable: loss weighting (class imbalance)
+    overrides: {train: {class_weight: true}}
+  E6:
+    name: Pretrained GloVe-100d embeddings
+    variable: embedding initialisation (transfer learning)
+    overrides: {model: {pretrained_embeddings: data/external/glove-wiki-gigaword-100.gz}}
+  E7:
+    name: TextCNN architecture
+    variable: architecture
+    overrides: {model: {arch: textcnn}}
+  E8:
+    name: Transformer encoder architecture
+    variable: architecture
+    overrides: {model: {arch: transformer}}
+  E9:
+    name: Noise augmentation (leet/typo)
+    variable: data augmentation
+    overrides: {train: {augment: true}}
