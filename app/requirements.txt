@@ -1,0 +1,10 @@
+# Minimal dependencies to run the Streamlit app (e.g. on Streamlit Community Cloud).
+# CPU-only PyTorch wheel keeps the install small.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+streamlit>=1.35
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+joblib>=1.3
