@@ -38,8 +38,24 @@ const P = (text, opts = {}) => new Paragraph({
   spacing: { after: opts.after ?? 100, before: opts.before ?? 0, line: opts.line ?? 276 },
   indent: opts.indent, keepNext: opts.keepNext,
 });
-const H1 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun(t)] });
-const H2 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun(t)] });
+const HEADINGS = [];
+const H1 = (t) => { HEADINGS.push({ level: 1, text: t }); return new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun(t)] }); };
+const H2 = (t) => { HEADINGS.push({ level: 2, text: t }); return new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun(t)] }); };
+
+// Static table of contents (LibreOffice does not refresh TOC fields when converting to PDF).
+// pages: {heading text: page number}; missing -> "" (first pass keeps identical layout).
+function staticToc(pages = {}) {
+  const { TabStopType, LeaderType, Tab } = require("docx");
+  return HEADINGS.map((h) => new Paragraph({
+    spacing: { after: h.level === 1 ? 30 : 0, before: h.level === 1 ? 70 : 0, line: 252 },
+    indent: { left: h.level === 1 ? 0 : 360 },
+    tabStops: [{ type: TabStopType.RIGHT, position: TEXT_W, leader: LeaderType.DOT }],
+    children: [
+      new TextRun({ text: h.text, bold: h.level === 1, size: h.level === 1 ? 21 : 20 }),
+      new TextRun({ children: [new Tab(), String(pages[h.text] ?? "00")], size: h.level === 1 ? 21 : 20, bold: h.level === 1 }),
+    ],
+  }));
+}
 const H3 = (t) => new Paragraph({ heading: HeadingLevel.HEADING_3, children: [new TextRun(t)] });
 const bullet = (text, level = 0) => new Paragraph({
   numbering: { reference: "bullets", level }, children: runs(text),
@@ -233,6 +249,6 @@ const fmtInt = (n) => Number(n).toLocaleString("en-US");
 
 module.exports = {
   ROOT, TEXT_W, P, H1, H2, H3, bullet, numbered, pageBreak, spacer, figure, table, titleBlock,
-  coverPage, makeDoc, save, readJSON, readCSV, f3, pct, pm, fmtInt, runs, resetCounters, nextFig,
+  coverPage, makeDoc, save, HEADINGS, staticToc, readJSON, readCSV, f3, pct, pm, fmtInt, runs, resetCounters, nextFig,
   nextTab, TableOfContents, AlignmentType, Paragraph, TextRun,
 };

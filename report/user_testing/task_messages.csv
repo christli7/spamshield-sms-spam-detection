@@ -1,0 +1,11 @@
+id,text,true_label,source,model_spam_prob
+M01,How come i din c ü... Yup i cut my hair...,ham,test set,0.0
+M02,Oh gei. That happend to me in tron. Maybe ill dl it in 3d when its out,ham,test set,0.0
+M03,Thanks for the Vote. Now sing along with the stars with Karaoke on your mobile. For a FREE link just reply with SING now.,spam,test set,0.996
+M04,Guess what! Somebody you know secretly fancies you! Wanna find out who it is? Give us a call on 09065394973 from Landline DATEBox1282EssexCM61XN 150p/min 18,spam,test set,1.0
+M05,Your verification code is 482913. Do not share this code with anyone.,ham,probe set (model error),1.0
+M06,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",spam,test set (model error),0.003
+M07,Glad to see your reply.,ham,test set (model error),0.946
+M08,Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send COLLECT to 83600 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1,spam,test set,1.0
+M09,I called and said all to him:)then he have to choose this future.,ham,test set,0.001
+M10,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track,spam,probe set (model error),0.125
