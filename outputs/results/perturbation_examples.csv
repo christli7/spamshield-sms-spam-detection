@@ -1,0 +1,49 @@
+,,label,y,text
+clean,0,ham,0,Guai... Ü shd haf seen him when he's naughty... Ü so free today? Can go jogging...
+clean,1,spam,1,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUST SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800
+clean,2,ham,0,"Good evening Sir, Al Salam Wahleykkum.sharing a happy news.By the grace of God, i got an offer from Tayseer,TISSCO and i joined.Hope you are fine.Inshah Allah,meet you sometime.Rakhesh,visitor from India."
+clean,3,ham,0,I have no idea where you are
+clean,4,ham,0,Are you not around or just still asleep? :V
+clean,5,ham,0,I like you peoples very much:) but am very shy pa.
+clean,6,ham,0,Good morning princess! Have a great day!
+clean,7,ham,0,Now? I'm going out 4 dinner soon..
+leet,0,ham,0,Guai... Ü 5hd haf seen h1m when he's naughty... Ü so free today? Can go jogging...
+leet,1,spam,1,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDIA CUS7 SERVs SED YES. L8ER GOT MEGA BILL. 3 DONT G1V A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800
+leet,2,ham,0,"Good evening Sir, Al 54l4m Wahleykkum.sharing a happy news.By the grace of God, i got an off3r from Tayseer,TISSCO and i joined.Hope you are fine.Inshah Allah,meet y0u sometime.Rakhesh,visitor from India."
+leet,3,ham,0,I have no idea where you are
+leet,4,ham,0,Are you not 4r0und or ju5t still asleep? :V
+leet,5,ham,0,I like y0u peoples very much:) but am very shy pa.
+leet,6,ham,0,Good morning princess! Have a great day!
+leet,7,ham,0,Now? I'm going out 4 dinner soon..
+typo,0,ham,0,Guai... Ü sh haf seen him when he's naughty... Ü so free today? Can go jogging...
+typo,1,spam,1,ASKED 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. NDIA CUST dERVs SEED YES. L8ER GOT MEGA BILL. 3 DONT GIV A SHIT. BAILIFF DE IN DAYS. I O £250 3 WANT £800
+typo,2,ham,0,"Good evening Sir, Al Salam Wahleykkum.sharing a happy news.By the graace of God, i got an offee from Tayseer,TISSCO and i joined.Hope you are fine.Inshah Allah,meet you sometime.Rakhesh,visitor from India."
+typo,3,ham,0,I have no idea where you are
+typo,4,ham,0,Are you not around or just still asleep? :V
+typo,5,ham,0,I like you poples very much:) but am very shy pa.
+typo,6,ham,0,Good morning princess! Have a great day!
+typo,7,ham,0,Now? I'm going out 4 dinner soon..
+mixed,0,ham,0,Guai... Ü 5hd haf seen him when he's naughty... Ü so free today? Can go jogging...
+mixed,1,spam,1,4SK3D 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDDIA CUST SERVs SED YES. L8ER GGOT MEGA BILL. 3 DDONT GIV A SHIT. BAILIFF DUE IN DAYS. I O £250 3 WANT £800
+mixed,2,ham,0,"Good evenning Sir, Al Salam Wahleykkum.sharing a happy news.By the grace of God, i got an offer from Tayseer,TISSCO and i joined.Hope you are fine.Inshah Allah,meet you sometime.Rakhesh,visitor from India."
+mixed,3,ham,0,I have no id3a where you are
+mixed,4,ham,0,Are you not around or just still asleep? :V
+mixed,5,ham,0,I like you peoples ery much:) buy am very shy pa.
+mixed,6,ham,0,Good morning princess! Have a great day!
+mixed,7,ham,0,Now? I'm going out 4 dinner soon..
+mixed_50,0,ham,0,Guai... Ü 5hd haf seen him when he's naughty... Ü so free today? Can go jogging...
+mixed_50,1,spam,1,4SK3D 3MOBILE IF 0870 CHATLINES INCLU IN FREE MINS. INDDIA CUST SERVs SED YES. L8ER GGOT MEG4 BILL. 3 DOmT hIV A SHIT. BAILIFg DUE IN DAYS. I O £250 3 WANT £800
+mixed_50,2,ham,0,"Good evening Sir, Al Salam Wahleykkum.sharing a happy news.By the grace of God, i got an 0ff3r from Tayseer,TISSCO and i joined.Hope youu are fine.Inshah Allah,meet you sometime.Rakhesh,visitor fron India."
+mixed_50,3,ham,0,I ave no ideaa where ypu are
+mixed_50,4,ham,0,Are you n0t around or jus7 still asleep? :V
+mixed_50,5,ham,0,I like you pe0pl35 v3ry much:) bu7 am very shy pa.
+mixed_50,6,ham,0,Goos morn1ng princess! Hav3 a great day!
+mixed_50,7,ham,0,Now? I'm g01ng 0u7 4 dinner soon..
+mixed_100,0,ham,0,Guai... Ü 5hd had 5e3n himm wheen he's naughty... Ü so fre3 today? Cna go jogging...
+mixed_100,1,spam,1,AASKED 3MOBILE IF 0870 CjATLINES INCLi IN FREw MINS. INDI4 CUSy S3RV5 SEf YES. L8ER GiT EGA BILL. 3 DONTT GIb A SHIT. BAILIFd DE IN DAYS. I O £250 3 WANy £800
+mixed_100,2,ham,0,"GGood veening Sir, Al Sqlam Wahleykkum.sharing a happ news.By 7he grcae of God, i gor an off3r fr0m Tayseer,TISSCO nad i joined.Hope y0u aree fine.Inshah Allah,meet y0u sometime.Rakhesh,visitor fromm India."
+mixed_100,3,ham,0,I havw no 1d34 wh3r3 y0u 4re
+mixed_100,4,ham,0,4r3 y0u npt aruond or jusy 571ll asleep? :V
+mixed_100,5,ham,0,I ilke y0u pe0pl35 v3ry much:) bu7 am v3ry hy pa.
+mixed_100,6,ham,0,God mornng princess! Haave a gr3at day!
+mixed_100,7,ham,0,Now? I'm g01ng ou7 4 dibner soon..

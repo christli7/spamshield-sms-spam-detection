@@ -1,0 +1,745 @@
+exp,seed,category,y,prob,text
+B,42,parcel delivery scam,1,0.8558040261268616,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+B,42,subscription phishing,1,0.9017412066459656,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+B,42,bank phishing,1,0.889689564704895,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+B,42,family impersonation,1,0.0007502943044528365,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+B,42,job scam,1,0.01969917304813862,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+B,42,account phishing,1,0.24991562962532043,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+B,42,toll scam,1,0.7916480302810669,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+B,42,prize scam,1,0.9448061585426331,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+B,42,crypto scam,1,0.9544537663459778,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+B,42,utility scam,1,0.8867081999778748,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+B,42,tax refund phishing,1,0.8764333128929138,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+B,42,SIM scam,1,0.4114707410335541,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+B,42,OTP / verification,0,0.9865646362304688,Your verification code is 482913. Do not share this code with anyone.
+B,42,ride-hailing notification,0,0.1390615701675415,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+B,42,appointment reminder,0,0.5374683141708374,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+B,42,personal chat,0,0.0005938241956755519,"Hey, are we still meeting at the library after class? I'll bring the notes"
+B,42,shipping notification,0,0.9421406984329224,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+B,42,personal chat,0,0.002042056294158101,"Mom said dinner is at 7 tonight, don't be late"
+B,42,payment receipt,0,0.5668656826019287,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+B,42,personal chat,0,0.003712790785357356,Can you send me the slides from today's lecture? I missed the last 20 minutes
+B,42,personal chat,0,0.0031922373455017805,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+B,42,travel notification,0,0.4379100203514099,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+B,42,personal chat,0,0.011057727970182896,"The meeting has been moved to Room 305, see you at 2pm"
+B,42,personal chat,0,0.000993570196442306,"Thanks for the transfer, I received the money. Talk later"
+B,43,parcel delivery scam,1,0.2605782151222229,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+B,43,subscription phishing,1,0.9556787610054016,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+B,43,bank phishing,1,0.9576767683029175,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+B,43,family impersonation,1,0.000549356103874743,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+B,43,job scam,1,0.12265538424253464,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+B,43,account phishing,1,0.21113015711307526,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+B,43,toll scam,1,0.6979796886444092,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+B,43,prize scam,1,0.9595173001289368,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+B,43,crypto scam,1,0.9774670004844666,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+B,43,utility scam,1,0.9744011759757996,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+B,43,tax refund phishing,1,0.5967691540718079,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+B,43,SIM scam,1,0.7780147790908813,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+B,43,OTP / verification,0,0.8030509948730469,Your verification code is 482913. Do not share this code with anyone.
+B,43,ride-hailing notification,0,0.03381212428212166,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+B,43,appointment reminder,0,0.36980903148651123,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+B,43,personal chat,0,0.000333672680426389,"Hey, are we still meeting at the library after class? I'll bring the notes"
+B,43,shipping notification,0,0.9169015884399414,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+B,43,personal chat,0,0.0003256947093177587,"Mom said dinner is at 7 tonight, don't be late"
+B,43,payment receipt,0,0.24410966038703918,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+B,43,personal chat,0,0.00109125766903162,Can you send me the slides from today's lecture? I missed the last 20 minutes
+B,43,personal chat,0,0.07414054125547409,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+B,43,travel notification,0,0.2929764986038208,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+B,43,personal chat,0,0.010508841834962368,"The meeting has been moved to Room 305, see you at 2pm"
+B,43,personal chat,0,0.0017042007530108094,"Thanks for the transfer, I received the money. Talk later"
+B,44,parcel delivery scam,1,0.9954174757003784,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+B,44,subscription phishing,1,0.9463236331939697,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+B,44,bank phishing,1,0.9406262040138245,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+B,44,family impersonation,1,0.0005891557084396482,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+B,44,job scam,1,0.8590618371963501,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+B,44,account phishing,1,0.9748061895370483,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+B,44,toll scam,1,0.9302901029586792,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+B,44,prize scam,1,0.99649977684021,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+B,44,crypto scam,1,0.9875746369361877,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+B,44,utility scam,1,0.8684610724449158,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+B,44,tax refund phishing,1,0.9887521862983704,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+B,44,SIM scam,1,0.916815996170044,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+B,44,OTP / verification,0,0.9814471006393433,Your verification code is 482913. Do not share this code with anyone.
+B,44,ride-hailing notification,0,0.020676761865615845,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+B,44,appointment reminder,0,0.01734946109354496,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+B,44,personal chat,0,0.0003969399840570986,"Hey, are we still meeting at the library after class? I'll bring the notes"
+B,44,shipping notification,0,0.9760246872901917,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+B,44,personal chat,0,0.00043760170228779316,"Mom said dinner is at 7 tonight, don't be late"
+B,44,payment receipt,0,0.6922473907470703,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+B,44,personal chat,0,0.0014811920700594783,Can you send me the slides from today's lecture? I missed the last 20 minutes
+B,44,personal chat,0,0.01563291810452938,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+B,44,travel notification,0,0.9107765555381775,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+B,44,personal chat,0,0.002110561355948448,"The meeting has been moved to Room 305, see you at 2pm"
+B,44,personal chat,0,0.001967670628800988,"Thanks for the transfer, I received the money. Talk later"
+E1,42,parcel delivery scam,1,0.8604702353477478,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E1,42,subscription phishing,1,0.7373960018157959,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E1,42,bank phishing,1,0.9381589293479919,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E1,42,family impersonation,1,0.00363594526425004,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E1,42,job scam,1,0.21742087602615356,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E1,42,account phishing,1,0.7802301049232483,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E1,42,toll scam,1,0.9523858428001404,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E1,42,prize scam,1,0.5865783095359802,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E1,42,crypto scam,1,0.9635584950447083,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E1,42,utility scam,1,0.9455079436302185,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E1,42,tax refund phishing,1,0.9056283235549927,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E1,42,SIM scam,1,0.10717001557350159,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E1,42,OTP / verification,0,0.8166010975837708,Your verification code is 482913. Do not share this code with anyone.
+E1,42,ride-hailing notification,0,0.18218322098255157,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E1,42,appointment reminder,0,0.7148255705833435,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E1,42,personal chat,0,0.003013010835275054,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E1,42,shipping notification,0,0.43082812428474426,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E1,42,personal chat,0,0.024050923064351082,"Mom said dinner is at 7 tonight, don't be late"
+E1,42,payment receipt,0,0.8517901301383972,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E1,42,personal chat,0,0.011088352650403976,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E1,42,personal chat,0,0.011824737302958965,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E1,42,travel notification,0,0.6299206018447876,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E1,42,personal chat,0,0.012400632724165916,"The meeting has been moved to Room 305, see you at 2pm"
+E1,42,personal chat,0,0.004235114902257919,"Thanks for the transfer, I received the money. Talk later"
+E1,43,parcel delivery scam,1,0.9468234777450562,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E1,43,subscription phishing,1,0.9353482127189636,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E1,43,bank phishing,1,0.884758710861206,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E1,43,family impersonation,1,0.0025141024962067604,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E1,43,job scam,1,0.34910041093826294,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E1,43,account phishing,1,0.9004490971565247,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E1,43,toll scam,1,0.9390681982040405,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E1,43,prize scam,1,0.7036349177360535,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E1,43,crypto scam,1,0.9440297484397888,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E1,43,utility scam,1,0.9481867551803589,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E1,43,tax refund phishing,1,0.8851303458213806,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E1,43,SIM scam,1,0.16473399102687836,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E1,43,OTP / verification,0,0.4237253665924072,Your verification code is 482913. Do not share this code with anyone.
+E1,43,ride-hailing notification,0,0.05936463177204132,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E1,43,appointment reminder,0,0.35450756549835205,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E1,43,personal chat,0,0.002677475567907095,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E1,43,shipping notification,0,0.6187329292297363,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E1,43,personal chat,0,0.003824422135949135,"Mom said dinner is at 7 tonight, don't be late"
+E1,43,payment receipt,0,0.5164169669151306,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E1,43,personal chat,0,0.0042732227593660355,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E1,43,personal chat,0,0.3810431957244873,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E1,43,travel notification,0,0.7159200310707092,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E1,43,personal chat,0,0.04611698165535927,"The meeting has been moved to Room 305, see you at 2pm"
+E1,43,personal chat,0,0.00466565415263176,"Thanks for the transfer, I received the money. Talk later"
+E1,44,parcel delivery scam,1,0.9620203971862793,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E1,44,subscription phishing,1,0.8082305788993835,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E1,44,bank phishing,1,0.9217087030410767,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E1,44,family impersonation,1,0.0023065677378326654,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E1,44,job scam,1,0.7599672079086304,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E1,44,account phishing,1,0.9870895743370056,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E1,44,toll scam,1,0.9826174378395081,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E1,44,prize scam,1,0.9080484509468079,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E1,44,crypto scam,1,0.9776989221572876,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E1,44,utility scam,1,0.9378748536109924,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E1,44,tax refund phishing,1,0.9464449882507324,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E1,44,SIM scam,1,0.4962852895259857,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E1,44,OTP / verification,0,0.38606375455856323,Your verification code is 482913. Do not share this code with anyone.
+E1,44,ride-hailing notification,0,0.18576453626155853,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E1,44,appointment reminder,0,0.3960358798503876,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E1,44,personal chat,0,0.0027795606292784214,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E1,44,shipping notification,0,0.5201154947280884,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E1,44,personal chat,0,0.004846701864153147,"Mom said dinner is at 7 tonight, don't be late"
+E1,44,payment receipt,0,0.7719995975494385,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E1,44,personal chat,0,0.004401155281811953,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E1,44,personal chat,0,0.016234925016760826,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E1,44,travel notification,0,0.9579818248748779,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E1,44,personal chat,0,0.03126559033989906,"The meeting has been moved to Room 305, see you at 2pm"
+E1,44,personal chat,0,0.004719473421573639,"Thanks for the transfer, I received the money. Talk later"
+E2,42,parcel delivery scam,1,0.12512686848640442,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E2,42,subscription phishing,1,0.7788996696472168,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E2,42,bank phishing,1,0.7151987552642822,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E2,42,family impersonation,1,0.0003790284681599587,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E2,42,job scam,1,0.015527326613664627,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E2,42,account phishing,1,0.1346234381198883,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E2,42,toll scam,1,0.9015958309173584,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E2,42,prize scam,1,0.5508041977882385,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E2,42,crypto scam,1,0.989477813243866,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E2,42,utility scam,1,0.8269026279449463,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E2,42,tax refund phishing,1,0.8733909130096436,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E2,42,SIM scam,1,0.10663139075040817,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E2,42,OTP / verification,0,0.9999052286148071,Your verification code is 482913. Do not share this code with anyone.
+E2,42,ride-hailing notification,0,0.09257015585899353,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E2,42,appointment reminder,0,0.09623464196920395,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E2,42,personal chat,0,0.00023726535437162966,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E2,42,shipping notification,0,0.9957063794136047,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E2,42,personal chat,0,0.0002436415816191584,"Mom said dinner is at 7 tonight, don't be late"
+E2,42,payment receipt,0,0.07548803836107254,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E2,42,personal chat,0,0.0004927268601022661,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E2,42,personal chat,0,0.001967179123312235,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E2,42,travel notification,0,0.17100930213928223,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E2,42,personal chat,0,0.0024466514587402344,"The meeting has been moved to Room 305, see you at 2pm"
+E2,42,personal chat,0,0.0016970952274277806,"Thanks for the transfer, I received the money. Talk later"
+E2,43,parcel delivery scam,1,0.2981126010417938,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E2,43,subscription phishing,1,0.9961732029914856,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E2,43,bank phishing,1,0.8219566345214844,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E2,43,family impersonation,1,0.0027599825989454985,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E2,43,job scam,1,0.18196550011634827,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E2,43,account phishing,1,0.44337499141693115,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E2,43,toll scam,1,0.6852583289146423,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E2,43,prize scam,1,0.9777764081954956,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E2,43,crypto scam,1,0.9114041924476624,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E2,43,utility scam,1,0.4182116389274597,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E2,43,tax refund phishing,1,0.912037193775177,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E2,43,SIM scam,1,0.6425768136978149,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E2,43,OTP / verification,0,0.9963142275810242,Your verification code is 482913. Do not share this code with anyone.
+E2,43,ride-hailing notification,0,0.011735626496374607,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E2,43,appointment reminder,0,0.20325903594493866,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E2,43,personal chat,0,0.00031114130979403853,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E2,43,shipping notification,0,0.9370895028114319,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E2,43,personal chat,0,0.0006884859758429229,"Mom said dinner is at 7 tonight, don't be late"
+E2,43,payment receipt,0,0.027511728927493095,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E2,43,personal chat,0,0.0046463534235954285,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E2,43,personal chat,0,0.04904153570532799,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E2,43,travel notification,0,0.20003800094127655,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E2,43,personal chat,0,0.0029957613442093134,"The meeting has been moved to Room 305, see you at 2pm"
+E2,43,personal chat,0,0.005458236671984196,"Thanks for the transfer, I received the money. Talk later"
+E2,44,parcel delivery scam,1,0.5016748905181885,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E2,44,subscription phishing,1,0.9643213152885437,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E2,44,bank phishing,1,0.508200466632843,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E2,44,family impersonation,1,0.002035387558862567,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E2,44,job scam,1,0.9550816416740417,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E2,44,account phishing,1,0.8069344162940979,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E2,44,toll scam,1,0.9894870519638062,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E2,44,prize scam,1,0.997636079788208,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E2,44,crypto scam,1,0.9591833353042603,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E2,44,utility scam,1,0.7153355479240417,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E2,44,tax refund phishing,1,0.976019561290741,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E2,44,SIM scam,1,0.7982410788536072,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E2,44,OTP / verification,0,0.9988504648208618,Your verification code is 482913. Do not share this code with anyone.
+E2,44,ride-hailing notification,0,0.0047762333415448666,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E2,44,appointment reminder,0,0.029570868238806725,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E2,44,personal chat,0,0.0006658742786385119,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E2,44,shipping notification,0,0.9981133937835693,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E2,44,personal chat,0,0.0007906826795078814,"Mom said dinner is at 7 tonight, don't be late"
+E2,44,payment receipt,0,0.18249337375164032,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E2,44,personal chat,0,0.0010546246776357293,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E2,44,personal chat,0,0.06293948739767075,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E2,44,travel notification,0,0.8904341459274292,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E2,44,personal chat,0,0.012708060443401337,"The meeting has been moved to Room 305, see you at 2pm"
+E2,44,personal chat,0,0.0036957806441932917,"Thanks for the transfer, I received the money. Talk later"
+E3,42,parcel delivery scam,1,0.6788871884346008,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E3,42,subscription phishing,1,0.9829058647155762,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E3,42,bank phishing,1,0.9780656695365906,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E3,42,family impersonation,1,0.0005692127742804587,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E3,42,job scam,1,0.5698161125183105,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E3,42,account phishing,1,0.7789323925971985,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E3,42,toll scam,1,0.9708573222160339,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E3,42,prize scam,1,0.9112625122070312,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E3,42,crypto scam,1,0.9676443934440613,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E3,42,utility scam,1,0.9877705574035645,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E3,42,tax refund phishing,1,0.9546088576316833,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E3,42,SIM scam,1,0.06289795786142349,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E3,42,OTP / verification,0,0.987013041973114,Your verification code is 482913. Do not share this code with anyone.
+E3,42,ride-hailing notification,0,0.4217189848423004,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E3,42,appointment reminder,0,0.14367197453975677,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E3,42,personal chat,0,0.0003930274397134781,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E3,42,shipping notification,0,0.9447436928749084,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E3,42,personal chat,0,0.0007467623217962682,"Mom said dinner is at 7 tonight, don't be late"
+E3,42,payment receipt,0,0.42925554513931274,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E3,42,personal chat,0,0.002264285460114479,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E3,42,personal chat,0,0.0019559154752641916,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E3,42,travel notification,0,0.22530882060527802,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E3,42,personal chat,0,0.0016829280648380518,"The meeting has been moved to Room 305, see you at 2pm"
+E3,42,personal chat,0,0.0009504705085419118,"Thanks for the transfer, I received the money. Talk later"
+E3,43,parcel delivery scam,1,0.9469393491744995,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E3,43,subscription phishing,1,0.9741573333740234,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E3,43,bank phishing,1,0.8746142387390137,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E3,43,family impersonation,1,0.0005670135142281651,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E3,43,job scam,1,0.4972809851169586,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E3,43,account phishing,1,0.8483299612998962,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E3,43,toll scam,1,0.509383499622345,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E3,43,prize scam,1,0.9076046943664551,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E3,43,crypto scam,1,0.9939836859703064,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E3,43,utility scam,1,0.990111768245697,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E3,43,tax refund phishing,1,0.913151741027832,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E3,43,SIM scam,1,0.7015405297279358,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E3,43,OTP / verification,0,0.9030418992042542,Your verification code is 482913. Do not share this code with anyone.
+E3,43,ride-hailing notification,0,0.01690109819173813,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E3,43,appointment reminder,0,0.41361239552497864,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E3,43,personal chat,0,0.0004124515689909458,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E3,43,shipping notification,0,0.8310871720314026,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E3,43,personal chat,0,0.00035050659789703786,"Mom said dinner is at 7 tonight, don't be late"
+E3,43,payment receipt,0,0.1424756944179535,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E3,43,personal chat,0,0.0010303388116881251,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E3,43,personal chat,0,0.017012791708111763,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E3,43,travel notification,0,0.41087570786476135,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E3,43,personal chat,0,0.00945092923939228,"The meeting has been moved to Room 305, see you at 2pm"
+E3,43,personal chat,0,0.003059299662709236,"Thanks for the transfer, I received the money. Talk later"
+E3,44,parcel delivery scam,1,0.9663493633270264,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E3,44,subscription phishing,1,0.7671660780906677,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E3,44,bank phishing,1,0.8956761360168457,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E3,44,family impersonation,1,0.0011994780506938696,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E3,44,job scam,1,0.7463216781616211,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E3,44,account phishing,1,0.9952556490898132,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E3,44,toll scam,1,0.9662344455718994,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E3,44,prize scam,1,0.9434105753898621,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E3,44,crypto scam,1,0.9674990773200989,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E3,44,utility scam,1,0.7187655568122864,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E3,44,tax refund phishing,1,0.9779742360115051,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E3,44,SIM scam,1,0.46191534399986267,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E3,44,OTP / verification,0,0.49457499384880066,Your verification code is 482913. Do not share this code with anyone.
+E3,44,ride-hailing notification,0,0.00952551793307066,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E3,44,appointment reminder,0,0.015712857246398926,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E3,44,personal chat,0,0.001444050227291882,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E3,44,shipping notification,0,0.7874366044998169,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E3,44,personal chat,0,0.0015040625585243106,"Mom said dinner is at 7 tonight, don't be late"
+E3,44,payment receipt,0,0.17058393359184265,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E3,44,personal chat,0,0.0020305407233536243,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E3,44,personal chat,0,0.01703657954931259,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E3,44,travel notification,0,0.7792891263961792,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E3,44,personal chat,0,0.008876899257302284,"The meeting has been moved to Room 305, see you at 2pm"
+E3,44,personal chat,0,0.0027203564532101154,"Thanks for the transfer, I received the money. Talk later"
+E4,42,parcel delivery scam,1,0.16048923134803772,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E4,42,subscription phishing,1,0.15480998158454895,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E4,42,bank phishing,1,0.166341632604599,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E4,42,family impersonation,1,0.08574628084897995,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E4,42,job scam,1,0.14127103984355927,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E4,42,account phishing,1,0.16326691210269928,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E4,42,toll scam,1,0.18792705237865448,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E4,42,prize scam,1,0.18203367292881012,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E4,42,crypto scam,1,0.22148758172988892,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E4,42,utility scam,1,0.1975051313638687,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E4,42,tax refund phishing,1,0.1695898324251175,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E4,42,SIM scam,1,0.1450355350971222,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E4,42,OTP / verification,0,0.2535203993320465,Your verification code is 482913. Do not share this code with anyone.
+E4,42,ride-hailing notification,0,0.19149315357208252,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E4,42,appointment reminder,0,0.17293567955493927,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E4,42,personal chat,0,0.12842684984207153,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E4,42,shipping notification,0,0.23764106631278992,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E4,42,personal chat,0,0.19923248887062073,"Mom said dinner is at 7 tonight, don't be late"
+E4,42,payment receipt,0,0.179667666554451,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E4,42,personal chat,0,0.12462203204631805,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E4,42,personal chat,0,0.15485011041164398,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E4,42,travel notification,0,0.17163614928722382,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E4,42,personal chat,0,0.1560659259557724,"The meeting has been moved to Room 305, see you at 2pm"
+E4,42,personal chat,0,0.09867114573717117,"Thanks for the transfer, I received the money. Talk later"
+E4,43,parcel delivery scam,1,0.16853560507297516,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E4,43,subscription phishing,1,0.16749857366085052,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E4,43,bank phishing,1,0.159174382686615,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E4,43,family impersonation,1,0.1433185338973999,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E4,43,job scam,1,0.17947478592395782,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E4,43,account phishing,1,0.16440792381763458,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E4,43,toll scam,1,0.1867881715297699,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E4,43,prize scam,1,0.19934703409671783,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E4,43,crypto scam,1,0.24130074679851532,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E4,43,utility scam,1,0.2128908485174179,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E4,43,tax refund phishing,1,0.17742903530597687,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E4,43,SIM scam,1,0.117459237575531,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E4,43,OTP / verification,0,0.1761341542005539,Your verification code is 482913. Do not share this code with anyone.
+E4,43,ride-hailing notification,0,0.15537907183170319,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E4,43,appointment reminder,0,0.2213750183582306,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E4,43,personal chat,0,0.14684392511844635,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E4,43,shipping notification,0,0.18347987532615662,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E4,43,personal chat,0,0.1766151487827301,"Mom said dinner is at 7 tonight, don't be late"
+E4,43,payment receipt,0,0.18958565592765808,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E4,43,personal chat,0,0.1262039840221405,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E4,43,personal chat,0,0.16606535017490387,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E4,43,travel notification,0,0.19978685677051544,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E4,43,personal chat,0,0.19812741875648499,"The meeting has been moved to Room 305, see you at 2pm"
+E4,43,personal chat,0,0.0959131270647049,"Thanks for the transfer, I received the money. Talk later"
+E4,44,parcel delivery scam,1,0.13638006150722504,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E4,44,subscription phishing,1,0.15467524528503418,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E4,44,bank phishing,1,0.17438653111457825,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E4,44,family impersonation,1,0.1446250081062317,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E4,44,job scam,1,0.2259811908006668,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E4,44,account phishing,1,0.23564961552619934,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E4,44,toll scam,1,0.2876183092594147,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E4,44,prize scam,1,0.24859975278377533,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E4,44,crypto scam,1,0.33964118361473083,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E4,44,utility scam,1,0.32687222957611084,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E4,44,tax refund phishing,1,0.18075117468833923,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E4,44,SIM scam,1,0.14979052543640137,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E4,44,OTP / verification,0,0.19499647617340088,Your verification code is 482913. Do not share this code with anyone.
+E4,44,ride-hailing notification,0,0.18737494945526123,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E4,44,appointment reminder,0,0.19772008061408997,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E4,44,personal chat,0,0.11236822605133057,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E4,44,shipping notification,0,0.1852273941040039,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E4,44,personal chat,0,0.12949161231517792,"Mom said dinner is at 7 tonight, don't be late"
+E4,44,payment receipt,0,0.3025100827217102,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E4,44,personal chat,0,0.15457181632518768,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E4,44,personal chat,0,0.15153706073760986,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E4,44,travel notification,0,0.29191190004348755,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E4,44,personal chat,0,0.22601628303527832,"The meeting has been moved to Room 305, see you at 2pm"
+E4,44,personal chat,0,0.13194642961025238,"Thanks for the transfer, I received the money. Talk later"
+E5,42,parcel delivery scam,1,0.9951966404914856,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E5,42,subscription phishing,1,0.9998589754104614,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E5,42,bank phishing,1,0.9970036149024963,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E5,42,family impersonation,1,8.873899787431583e-05,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E5,42,job scam,1,0.789298415184021,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E5,42,account phishing,1,0.9435413479804993,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E5,42,toll scam,1,0.9992939233779907,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E5,42,prize scam,1,0.9824811816215515,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E5,42,crypto scam,1,0.9998291730880737,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E5,42,utility scam,1,0.9997225403785706,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E5,42,tax refund phishing,1,0.9978964328765869,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E5,42,SIM scam,1,0.9995244741439819,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E5,42,OTP / verification,0,0.9999381303787231,Your verification code is 482913. Do not share this code with anyone.
+E5,42,ride-hailing notification,0,0.23834490776062012,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E5,42,appointment reminder,0,0.18004707992076874,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E5,42,personal chat,0,6.79038348607719e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E5,42,shipping notification,0,0.9948681592941284,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E5,42,personal chat,0,0.00022244115825742483,"Mom said dinner is at 7 tonight, don't be late"
+E5,42,payment receipt,0,0.27034685015678406,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E5,42,personal chat,0,0.0005667982040904462,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E5,42,personal chat,0,0.00021381332771852612,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E5,42,travel notification,0,0.7627891898155212,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E5,42,personal chat,0,0.01727955788373947,"The meeting has been moved to Room 305, see you at 2pm"
+E5,42,personal chat,0,0.0004821180191356689,"Thanks for the transfer, I received the money. Talk later"
+E5,43,parcel delivery scam,1,0.06669547408819199,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E5,43,subscription phishing,1,0.964453935623169,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E5,43,bank phishing,1,0.15486714243888855,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E5,43,family impersonation,1,5.897952360101044e-05,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E5,43,job scam,1,0.006609231699258089,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E5,43,account phishing,1,0.20412038266658783,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E5,43,toll scam,1,0.9608007073402405,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E5,43,prize scam,1,0.8018545508384705,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E5,43,crypto scam,1,0.9965134263038635,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E5,43,utility scam,1,0.9893149137496948,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E5,43,tax refund phishing,1,0.5438456535339355,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E5,43,SIM scam,1,0.5292308926582336,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E5,43,OTP / verification,0,0.9952430129051208,Your verification code is 482913. Do not share this code with anyone.
+E5,43,ride-hailing notification,0,0.0015034934040158987,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E5,43,appointment reminder,0,0.01750010997056961,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E5,43,personal chat,0,2.779333954094909e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E5,43,shipping notification,0,0.9884324669837952,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E5,43,personal chat,0,2.7372499971534126e-05,"Mom said dinner is at 7 tonight, don't be late"
+E5,43,payment receipt,0,0.0758611187338829,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E5,43,personal chat,0,0.0002871134493034333,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E5,43,personal chat,0,0.0009202500805258751,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E5,43,travel notification,0,0.49107033014297485,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E5,43,personal chat,0,0.004071585834026337,"The meeting has been moved to Room 305, see you at 2pm"
+E5,43,personal chat,0,0.0004938622005283833,"Thanks for the transfer, I received the money. Talk later"
+E5,44,parcel delivery scam,1,0.996209979057312,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E5,44,subscription phishing,1,0.9787622094154358,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E5,44,bank phishing,1,0.9934738278388977,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E5,44,family impersonation,1,7.212361379060894e-05,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E5,44,job scam,1,0.13697600364685059,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E5,44,account phishing,1,0.6178051233291626,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E5,44,toll scam,1,0.9994779229164124,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E5,44,prize scam,1,0.9999092817306519,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E5,44,crypto scam,1,0.9985474944114685,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E5,44,utility scam,1,0.9996216297149658,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E5,44,tax refund phishing,1,0.9995367527008057,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E5,44,SIM scam,1,0.9862785935401917,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E5,44,OTP / verification,0,0.9992995262145996,Your verification code is 482913. Do not share this code with anyone.
+E5,44,ride-hailing notification,0,0.0010393857955932617,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E5,44,appointment reminder,0,0.0008893259218893945,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E5,44,personal chat,0,3.3800406527007e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E5,44,shipping notification,0,0.9859333634376526,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E5,44,personal chat,0,7.07008657627739e-05,"Mom said dinner is at 7 tonight, don't be late"
+E5,44,payment receipt,0,0.9223780632019043,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E5,44,personal chat,0,0.00014713025302626193,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E5,44,personal chat,0,0.0007196522783488035,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E5,44,travel notification,0,0.2751443386077881,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E5,44,personal chat,0,0.00040691278991289437,"The meeting has been moved to Room 305, see you at 2pm"
+E5,44,personal chat,0,0.0009323632693849504,"Thanks for the transfer, I received the money. Talk later"
+E6,42,parcel delivery scam,1,0.6302444338798523,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E6,42,subscription phishing,1,0.9806697964668274,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E6,42,bank phishing,1,0.9014676213264465,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E6,42,family impersonation,1,0.0002889197494369,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E6,42,job scam,1,0.03721762076020241,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E6,42,account phishing,1,0.28285542130470276,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E6,42,toll scam,1,0.9090163111686707,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E6,42,prize scam,1,0.9761123657226562,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E6,42,crypto scam,1,0.9984330534934998,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E6,42,utility scam,1,0.6402703523635864,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E6,42,tax refund phishing,1,0.7553814649581909,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E6,42,SIM scam,1,0.9235173463821411,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E6,42,OTP / verification,0,0.4946005940437317,Your verification code is 482913. Do not share this code with anyone.
+E6,42,ride-hailing notification,0,0.02605893835425377,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E6,42,appointment reminder,0,0.09400840848684311,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E6,42,personal chat,0,0.00013933601439930499,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E6,42,shipping notification,0,0.6760430335998535,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E6,42,personal chat,0,0.00016663307906128466,"Mom said dinner is at 7 tonight, don't be late"
+E6,42,payment receipt,0,0.6935751438140869,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E6,42,personal chat,0,0.0016835667192935944,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E6,42,personal chat,0,0.007243433501571417,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E6,42,travel notification,0,0.028822964057326317,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E6,42,personal chat,0,0.00045826725545339286,"The meeting has been moved to Room 305, see you at 2pm"
+E6,42,personal chat,0,0.00025772344088181853,"Thanks for the transfer, I received the money. Talk later"
+E6,43,parcel delivery scam,1,0.7131631374359131,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E6,43,subscription phishing,1,0.9985394477844238,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E6,43,bank phishing,1,0.8831818699836731,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E6,43,family impersonation,1,0.0005930961924605072,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E6,43,job scam,1,0.1276853382587433,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E6,43,account phishing,1,0.19930553436279297,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E6,43,toll scam,1,0.9976819753646851,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E6,43,prize scam,1,0.9948514103889465,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E6,43,crypto scam,1,0.9780960083007812,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E6,43,utility scam,1,0.9205259084701538,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E6,43,tax refund phishing,1,0.9452869892120361,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E6,43,SIM scam,1,0.8280671834945679,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E6,43,OTP / verification,0,0.9283797144889832,Your verification code is 482913. Do not share this code with anyone.
+E6,43,ride-hailing notification,0,0.007046801969408989,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E6,43,appointment reminder,0,0.04012938216328621,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E6,43,personal chat,0,0.00031054418650455773,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E6,43,shipping notification,0,0.9972900152206421,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E6,43,personal chat,0,0.0003415121464058757,"Mom said dinner is at 7 tonight, don't be late"
+E6,43,payment receipt,0,0.9680432677268982,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E6,43,personal chat,0,0.003506511216983199,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E6,43,personal chat,0,0.0029189761262387037,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E6,43,travel notification,0,0.020209267735481262,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E6,43,personal chat,0,0.0010438358876854181,"The meeting has been moved to Room 305, see you at 2pm"
+E6,43,personal chat,0,0.0006897502462379634,"Thanks for the transfer, I received the money. Talk later"
+E6,44,parcel delivery scam,1,0.6291170716285706,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E6,44,subscription phishing,1,0.9997801184654236,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E6,44,bank phishing,1,0.8079782724380493,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E6,44,family impersonation,1,8.548742698621936e-06,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E6,44,job scam,1,0.030563507229089737,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E6,44,account phishing,1,0.0073339375667274,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E6,44,toll scam,1,0.9999488592147827,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E6,44,prize scam,1,0.998869001865387,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E6,44,crypto scam,1,0.9975178241729736,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E6,44,utility scam,1,0.9493539333343506,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E6,44,tax refund phishing,1,0.9510751962661743,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E6,44,SIM scam,1,0.8911927342414856,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E6,44,OTP / verification,0,0.9717152714729309,Your verification code is 482913. Do not share this code with anyone.
+E6,44,ride-hailing notification,0,0.001173878670670092,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E6,44,appointment reminder,0,0.0003519747406244278,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E6,44,personal chat,0,3.850946086458862e-06,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E6,44,shipping notification,0,0.9670508503913879,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E6,44,personal chat,0,5.337636139302049e-06,"Mom said dinner is at 7 tonight, don't be late"
+E6,44,payment receipt,0,0.9775478839874268,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E6,44,personal chat,0,6.0474558267742395e-05,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E6,44,personal chat,0,2.8284877771511674e-05,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E6,44,travel notification,0,0.00031782223959453404,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E6,44,personal chat,0,2.0647075871238485e-05,"The meeting has been moved to Room 305, see you at 2pm"
+E6,44,personal chat,0,1.5215777239063755e-05,"Thanks for the transfer, I received the money. Talk later"
+E7,42,parcel delivery scam,1,0.5148963332176208,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E7,42,subscription phishing,1,0.7644498348236084,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E7,42,bank phishing,1,0.6245490908622742,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E7,42,family impersonation,1,0.00031804380705580115,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E7,42,job scam,1,0.237740159034729,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E7,42,account phishing,1,0.457976758480072,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E7,42,toll scam,1,0.6982455849647522,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E7,42,prize scam,1,0.8542912602424622,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E7,42,crypto scam,1,0.9997125267982483,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E7,42,utility scam,1,0.9824862480163574,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E7,42,tax refund phishing,1,0.778997004032135,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E7,42,SIM scam,1,0.1970396339893341,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E7,42,OTP / verification,0,0.9995774626731873,Your verification code is 482913. Do not share this code with anyone.
+E7,42,ride-hailing notification,0,0.2458958476781845,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E7,42,appointment reminder,0,0.028316069394350052,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E7,42,personal chat,0,0.0004008846008218825,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E7,42,shipping notification,0,0.9992350339889526,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E7,42,personal chat,0,0.0011002733372151852,"Mom said dinner is at 7 tonight, don't be late"
+E7,42,payment receipt,0,0.3063872158527374,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E7,42,personal chat,0,0.006183764431625605,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E7,42,personal chat,0,0.009598317556083202,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E7,42,travel notification,0,0.3291262090206146,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E7,42,personal chat,0,0.02803049236536026,"The meeting has been moved to Room 305, see you at 2pm"
+E7,42,personal chat,0,0.00018327934958506376,"Thanks for the transfer, I received the money. Talk later"
+E7,43,parcel delivery scam,1,0.2610529065132141,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E7,43,subscription phishing,1,0.49061155319213867,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E7,43,bank phishing,1,0.70008784532547,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E7,43,family impersonation,1,0.0001029025370371528,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E7,43,job scam,1,0.6476262211799622,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E7,43,account phishing,1,0.6763874888420105,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E7,43,toll scam,1,0.7873269319534302,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E7,43,prize scam,1,0.8720003962516785,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E7,43,crypto scam,1,0.9999176263809204,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E7,43,utility scam,1,0.8147164583206177,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E7,43,tax refund phishing,1,0.889841616153717,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E7,43,SIM scam,1,0.5495014190673828,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E7,43,OTP / verification,0,0.9923698902130127,Your verification code is 482913. Do not share this code with anyone.
+E7,43,ride-hailing notification,0,0.004915585275739431,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E7,43,appointment reminder,0,0.10829318314790726,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E7,43,personal chat,0,5.347475234884769e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E7,43,shipping notification,0,0.9636285305023193,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E7,43,personal chat,0,1.4004152944835369e-05,"Mom said dinner is at 7 tonight, don't be late"
+E7,43,payment receipt,0,0.061359796673059464,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E7,43,personal chat,0,0.001267269835807383,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E7,43,personal chat,0,0.044430337846279144,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E7,43,travel notification,0,0.05651842802762985,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E7,43,personal chat,0,0.08023450523614883,"The meeting has been moved to Room 305, see you at 2pm"
+E7,43,personal chat,0,1.4265356185205746e-05,"Thanks for the transfer, I received the money. Talk later"
+E7,44,parcel delivery scam,1,0.6685276031494141,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E7,44,subscription phishing,1,0.51558917760849,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E7,44,bank phishing,1,0.16351556777954102,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E7,44,family impersonation,1,5.906203659833409e-05,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E7,44,job scam,1,0.9173824191093445,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E7,44,account phishing,1,0.4334837794303894,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E7,44,toll scam,1,0.6624448299407959,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E7,44,prize scam,1,0.9695234894752502,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E7,44,crypto scam,1,0.9971405267715454,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E7,44,utility scam,1,0.6738600134849548,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E7,44,tax refund phishing,1,0.709316611289978,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E7,44,SIM scam,1,0.8280606269836426,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E7,44,OTP / verification,0,0.9981803894042969,Your verification code is 482913. Do not share this code with anyone.
+E7,44,ride-hailing notification,0,0.002538096159696579,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E7,44,appointment reminder,0,0.06317676603794098,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E7,44,personal chat,0,4.702861042460427e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E7,44,shipping notification,0,0.9112860560417175,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E7,44,personal chat,0,6.992162525421008e-05,"Mom said dinner is at 7 tonight, don't be late"
+E7,44,payment receipt,0,0.06299453228712082,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E7,44,personal chat,0,0.000438371003838256,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E7,44,personal chat,0,0.005569951143115759,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E7,44,travel notification,0,0.0568738728761673,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E7,44,personal chat,0,0.018628835678100586,"The meeting has been moved to Room 305, see you at 2pm"
+E7,44,personal chat,0,4.9120895710075274e-05,"Thanks for the transfer, I received the money. Talk later"
+E8,42,parcel delivery scam,1,0.9738808274269104,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E8,42,subscription phishing,1,0.9884231686592102,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E8,42,bank phishing,1,0.9879788160324097,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E8,42,family impersonation,1,0.0009958361042663455,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E8,42,job scam,1,0.8404913544654846,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E8,42,account phishing,1,0.990071177482605,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E8,42,toll scam,1,0.977246105670929,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E8,42,prize scam,1,0.9816583395004272,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E8,42,crypto scam,1,0.9990772008895874,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E8,42,utility scam,1,0.9672496318817139,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E8,42,tax refund phishing,1,0.9931051135063171,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E8,42,SIM scam,1,0.02044941857457161,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E8,42,OTP / verification,0,0.9989293217658997,Your verification code is 482913. Do not share this code with anyone.
+E8,42,ride-hailing notification,0,0.5574014782905579,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E8,42,appointment reminder,0,0.17293097078800201,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E8,42,personal chat,0,0.000503293820656836,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E8,42,shipping notification,0,0.9989047050476074,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E8,42,personal chat,0,0.0008059933898039162,"Mom said dinner is at 7 tonight, don't be late"
+E8,42,payment receipt,0,0.13965804874897003,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E8,42,personal chat,0,0.004117749631404877,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E8,42,personal chat,0,0.0009361209231428802,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E8,42,travel notification,0,0.9823126196861267,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E8,42,personal chat,0,0.01362887118011713,"The meeting has been moved to Room 305, see you at 2pm"
+E8,42,personal chat,0,0.0010168125154450536,"Thanks for the transfer, I received the money. Talk later"
+E8,43,parcel delivery scam,1,0.841780424118042,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E8,43,subscription phishing,1,0.647987425327301,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E8,43,bank phishing,1,0.9267901182174683,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E8,43,family impersonation,1,0.01119839958846569,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E8,43,job scam,1,0.9829613566398621,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E8,43,account phishing,1,0.3923429250717163,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E8,43,toll scam,1,0.8889017105102539,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E8,43,prize scam,1,0.774481475353241,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E8,43,crypto scam,1,0.9998445510864258,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E8,43,utility scam,1,0.0020203921012580395,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E8,43,tax refund phishing,1,0.8791297078132629,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E8,43,SIM scam,1,0.26910173892974854,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E8,43,OTP / verification,0,0.999735414981842,Your verification code is 482913. Do not share this code with anyone.
+E8,43,ride-hailing notification,0,0.0008884264389052987,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E8,43,appointment reminder,0,0.04770659655332565,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E8,43,personal chat,0,4.6793480578344315e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E8,43,shipping notification,0,0.999470055103302,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E8,43,personal chat,0,4.4693857489619404e-05,"Mom said dinner is at 7 tonight, don't be late"
+E8,43,payment receipt,0,0.002517806366086006,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E8,43,personal chat,0,9.95345035335049e-05,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E8,43,personal chat,0,0.010353532619774342,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E8,43,travel notification,0,0.3481912910938263,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E8,43,personal chat,0,0.00018447630282025784,"The meeting has been moved to Room 305, see you at 2pm"
+E8,43,personal chat,0,8.025252463994548e-05,"Thanks for the transfer, I received the money. Talk later"
+E8,44,parcel delivery scam,1,0.9815030097961426,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E8,44,subscription phishing,1,0.9949401617050171,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E8,44,bank phishing,1,0.9947565793991089,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E8,44,family impersonation,1,0.0006291964673437178,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E8,44,job scam,1,0.8877775073051453,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E8,44,account phishing,1,0.965018630027771,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E8,44,toll scam,1,0.9905768632888794,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E8,44,prize scam,1,0.9955859184265137,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E8,44,crypto scam,1,0.9991601705551147,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E8,44,utility scam,1,0.19535329937934875,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E8,44,tax refund phishing,1,0.9938777089118958,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E8,44,SIM scam,1,0.5457841753959656,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E8,44,OTP / verification,0,0.9992606043815613,Your verification code is 482913. Do not share this code with anyone.
+E8,44,ride-hailing notification,0,0.002435940084978938,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E8,44,appointment reminder,0,0.020334666594862938,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E8,44,personal chat,0,0.00029267219360917807,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E8,44,shipping notification,0,0.9993510842323303,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E8,44,personal chat,0,0.00020919102826155722,"Mom said dinner is at 7 tonight, don't be late"
+E8,44,payment receipt,0,0.160634383559227,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E8,44,personal chat,0,0.0012376668164506555,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E8,44,personal chat,0,0.057793714106082916,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E8,44,travel notification,0,0.6809587478637695,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E8,44,personal chat,0,0.006737891584634781,"The meeting has been moved to Room 305, see you at 2pm"
+E8,44,personal chat,0,0.002266043098643422,"Thanks for the transfer, I received the money. Talk later"
+E9,42,parcel delivery scam,1,0.9989483952522278,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E9,42,subscription phishing,1,0.9896382093429565,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E9,42,bank phishing,1,0.9976010918617249,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E9,42,family impersonation,1,0.0001928908604895696,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E9,42,job scam,1,0.35620543360710144,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E9,42,account phishing,1,0.828671932220459,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E9,42,toll scam,1,0.9890276193618774,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E9,42,prize scam,1,0.862278938293457,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E9,42,crypto scam,1,0.9981845021247864,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E9,42,utility scam,1,0.9865635633468628,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E9,42,tax refund phishing,1,0.8914759755134583,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E9,42,SIM scam,1,0.7307347059249878,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E9,42,OTP / verification,0,0.9987691044807434,Your verification code is 482913. Do not share this code with anyone.
+E9,42,ride-hailing notification,0,0.4496414065361023,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E9,42,appointment reminder,0,0.1741645187139511,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E9,42,personal chat,0,6.865247269161046e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E9,42,shipping notification,0,0.8843860030174255,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E9,42,personal chat,0,0.00023659487487748265,"Mom said dinner is at 7 tonight, don't be late"
+E9,42,payment receipt,0,0.7233583331108093,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E9,42,personal chat,0,0.0027905446477234364,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E9,42,personal chat,0,0.0004159253148827702,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E9,42,travel notification,0,0.9242793917655945,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E9,42,personal chat,0,0.0007408871315419674,"The meeting has been moved to Room 305, see you at 2pm"
+E9,42,personal chat,0,0.0005362447118386626,"Thanks for the transfer, I received the money. Talk later"
+E9,43,parcel delivery scam,1,0.1719590574502945,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E9,43,subscription phishing,1,0.9402456283569336,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E9,43,bank phishing,1,0.9964350461959839,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E9,43,family impersonation,1,0.00011089442705269903,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E9,43,job scam,1,0.05017983168363571,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E9,43,account phishing,1,0.9353277683258057,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E9,43,toll scam,1,0.9181209206581116,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E9,43,prize scam,1,0.9714248180389404,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E9,43,crypto scam,1,0.9904518127441406,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E9,43,utility scam,1,0.8467239737510681,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E9,43,tax refund phishing,1,0.8173618912696838,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E9,43,SIM scam,1,0.3328184187412262,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E9,43,OTP / verification,0,0.934739351272583,Your verification code is 482913. Do not share this code with anyone.
+E9,43,ride-hailing notification,0,0.022972596809267998,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E9,43,appointment reminder,0,0.009465443901717663,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E9,43,personal chat,0,7.483002991648391e-05,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E9,43,shipping notification,0,0.5842193961143494,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E9,43,personal chat,0,8.61449443618767e-05,"Mom said dinner is at 7 tonight, don't be late"
+E9,43,payment receipt,0,0.32315486669540405,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E9,43,personal chat,0,0.0002559056447353214,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E9,43,personal chat,0,0.007340417709201574,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E9,43,travel notification,0,0.7393367290496826,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E9,43,personal chat,0,0.0021647687535732985,"The meeting has been moved to Room 305, see you at 2pm"
+E9,43,personal chat,0,0.0005809640279039741,"Thanks for the transfer, I received the money. Talk later"
+E9,44,parcel delivery scam,1,0.991678774356842,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+E9,44,subscription phishing,1,0.8349791765213013,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+E9,44,bank phishing,1,0.9156977534294128,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+E9,44,family impersonation,1,0.0007281083380803466,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+E9,44,job scam,1,0.6788038611412048,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+E9,44,account phishing,1,0.9387702941894531,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+E9,44,toll scam,1,0.9784762263298035,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+E9,44,prize scam,1,0.9670364260673523,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+E9,44,crypto scam,1,0.9779036641120911,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+E9,44,utility scam,1,0.8888387680053711,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+E9,44,tax refund phishing,1,0.9354466199874878,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+E9,44,SIM scam,1,0.9108589887619019,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+E9,44,OTP / verification,0,0.9060742259025574,Your verification code is 482913. Do not share this code with anyone.
+E9,44,ride-hailing notification,0,0.02201419323682785,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+E9,44,appointment reminder,0,0.36128053069114685,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+E9,44,personal chat,0,0.0009223295492120087,"Hey, are we still meeting at the library after class? I'll bring the notes"
+E9,44,shipping notification,0,0.700036346912384,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+E9,44,personal chat,0,0.0013902863720431924,"Mom said dinner is at 7 tonight, don't be late"
+E9,44,payment receipt,0,0.20860201120376587,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+E9,44,personal chat,0,0.0016313864616677165,Can you send me the slides from today's lecture? I missed the last 20 minutes
+E9,44,personal chat,0,0.006471407134085894,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+E9,44,travel notification,0,0.9382166266441345,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+E9,44,personal chat,0,0.007173763122409582,"The meeting has been moved to Room 305, see you at 2pm"
+E9,44,personal chat,0,0.002647960791364312,"Thanks for the transfer, I received the money. Talk later"
+R0,0,parcel delivery scam,1,0.31311878495117873,USPS: Your package could not be delivered due to an incomplete address. Update your details here: https://usps-redelivery-help.com/track
+R0,0,subscription phishing,1,0.6756161827233307,Your Netflix subscription has been suspended. Please verify your payment information at http://netflix-billing-update.net to avoid cancellation.
+R0,0,bank phishing,1,0.5246372783881723,"ALERT: Unusual sign-in detected on your bank account. If this wasn't you, secure your account now: bit.ly/3xSecure"
+R0,0,family impersonation,1,0.0022057483745961002,"Hi Mum, I dropped my phone and this is my new number. Can you send me 300 for the repair? I'll pay you back tomorrow"
+R0,0,job scam,1,0.4072420395606442,Congratulations! You have been selected for a remote part-time job. Earn $500/day working from home. Reply YES to learn more.
+R0,0,account phishing,1,0.3149822454681981,Your Apple ID has been locked for security reasons. Unlock it within 24 hours at http://appleid-verify-support.com
+R0,0,toll scam,1,0.6771914788277824,Final notice: your toll payment of $4.15 is overdue. Pay now to avoid a $50 late fee: https://e-zpass-tollpay.info
+R0,0,prize scam,1,0.943377477872771,You have won a $1000 Walmart gift card! Claim your prize at www.claim-rewards-now.com before it expires tonight
+R0,0,crypto scam,1,0.9660607435427518,Crypto investment opportunity: double your bitcoin in 7 days guaranteed. Contact our advisor on WhatsApp +44 7700 900123
+R0,0,utility scam,1,0.824636830799894,Your electricity will be disconnected tonight due to an unpaid bill. Call 0800 123 4567 immediately to make a payment
+R0,0,tax refund phishing,1,0.9135491104826182,IRS: You are eligible for a tax refund of $326.75. Submit your claim at http://irs-refund-portal.org
+R0,0,SIM scam,1,0.5636073763696441,"Dear customer, your SIM card will be deactivated today. Reply with your full name and date of birth to keep your number active"
+R0,0,OTP / verification,0,0.7203307742705101,Your verification code is 482913. Do not share this code with anyone.
+R0,0,ride-hailing notification,0,0.04351447007987353,Your driver is arriving in 3 minutes. Plate number B 1234 XYZ.
+R0,0,appointment reminder,0,0.03939554707369691,Reminder: your dentist appointment is tomorrow at 10:30 am. Reply C to confirm or R to reschedule.
+R0,0,personal chat,0,0.00015097432937759912,"Hey, are we still meeting at the library after class? I'll bring the notes"
+R0,0,shipping notification,0,0.594719106882351,Your order #A10293 has been shipped and will arrive on Friday. Track it in the app.
+R0,0,personal chat,0,0.00013157965940491592,"Mom said dinner is at 7 tonight, don't be late"
+R0,0,payment receipt,0,0.08455610724133593,Payment of $45.00 to Spotify was successful. Your next billing date is 12 January.
+R0,0,personal chat,0,0.0060441983279031245,Can you send me the slides from today's lecture? I missed the last 20 minutes
+R0,0,personal chat,0,0.0474278258347211,"Happy birthday!! Hope you have an amazing day, let's celebrate this weekend"
+R0,0,travel notification,0,0.45902787244035936,Your flight GA 402 to Bali has been delayed to 14:45. We apologise for the inconvenience.
+R0,0,personal chat,0,0.009644039837310506,"The meeting has been moved to Room 305, see you at 2pm"
+R0,0,personal chat,0,0.0018949415103774673,"Thanks for the transfer, I received the money. Talk later"
