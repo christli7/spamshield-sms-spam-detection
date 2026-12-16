@@ -12,9 +12,9 @@ const body = [
     "SpamShield: Deep Learning-Based SMS Spam and Scam Detection",
     "for everyday mobile phone users", [
       ["Item", "Detail"],
-      ["Group member", "Christopher Li — 2802418992 (individual project)"],
-      ["Course / class", "COMP6826001 — Deep Learning, Undergraduate"],
-      ["Term", "Odd semester, academic year 2026/2027 — BINUS University"],
+      ["Group member", "Christopher Li (2802418992), individual project"],
+      ["Course / class", "COMP6826001 Deep Learning, Undergraduate"],
+      ["Term", "Odd semester, academic year 2026/2027, BINUS University"],
       ["Repository", "https://github.com/christli7/spamshield-sms-spam-detection"],
     ]),
 
@@ -31,7 +31,7 @@ const body = [
     ["Property", "Value"],
     ["Data type", "English SMS text (one message per row) + binary label"],
     ["Size", `${D.fmtInt(eda.raw)} messages: 4,827 ham (86.6%), 747 spam (13.4%)`],
-    ["Classes", "2 — ham (legitimate) and spam"],
+    ["Classes", "2: ham (legitimate) and spam"],
     ["Origin", "Spam: Grumbletext UK complaint forum; ham: NUS SMS Corpus (Singapore students), Caroline Tagg's thesis corpus, SMS Spam Corpus v0.1"],
     ["Initial quality check", `${eda.dup_removed} exact duplicate messages (${D.pct(eda.dup_removed / eda.raw)}), no missing values, HTML-escaped anonymisation placeholders (e.g. "&lt;#&gt;") that appear only in ham`],
   ], [2600, D.TEXT_W - 2600], "Dataset summary."),
@@ -40,15 +40,15 @@ const body = [
 
   H1("3. Selected Deep Learning Methods and Baseline"),
   P("Three deep learning architectures, all implemented in PyTorch with a sigmoid output and binary cross-entropy loss, plus non-deep references:"),
-  bullet("**BiLSTM (deep learning baseline)** — 100-d embedding → bidirectional LSTM (64 units per direction) → max-pooling over time → linear output (Hochreiter & Schmidhuber, 1997)."),
-  bullet("**TextCNN** — parallel 1-D convolutions with kernel sizes 3/4/5 (100 filters each) and max-over-time pooling (Kim, 2014)."),
-  bullet("**Transformer encoder** — 2 self-attention layers, 4 heads, learned positional embeddings, trained from scratch (Vaswani et al., 2017)."),
-  bullet("**Transfer learning variant** — the BiLSTM initialised with pretrained GloVe 100-d word vectors (Pennington et al., 2014) and fine-tuned."),
-  bullet("**Non-deep references** — TF-IDF (word 1–2-grams) + logistic regression, and a majority-class predictor (always \"ham\")."),
+  bullet("**BiLSTM (deep learning baseline):** 100-d embedding → bidirectional LSTM (64 units per direction) → max-pooling over time → linear output (Hochreiter & Schmidhuber, 1997)."),
+  bullet("**TextCNN:** parallel 1-D convolutions with kernel sizes 3/4/5 (100 filters each) and max-over-time pooling (Kim, 2014)."),
+  bullet("**Transformer encoder:** 2 self-attention layers, 4 heads, learned positional embeddings, trained from scratch (Vaswani et al., 2017)."),
+  bullet("**Transfer learning variant:** the BiLSTM initialised with pretrained GloVe 100-d word vectors (Pennington et al., 2014) and fine-tuned."),
+  bullet("**Non-deep references:** TF-IDF (word 1–2-grams) + logistic regression, and a majority-class predictor (always \"ham\")."),
   P("**Experiment scenarios.** The baseline uses Adam, learning rate 1e-3, batch size 32, 20 epochs (best epoch chosen by validation loss), dropout 0.3, gradient clipping 1.0, unweighted loss and no augmentation. Each scenario changes **exactly one** variable; each run is repeated with three random seeds (42, 43, 44) to measure variance.", { before: 60 }),
   ...table([
     ["ID", "Variable changed", "Baseline value", "Scenario value", "Purpose"],
-    ["B", "—", "—", "—", "Reference configuration"],
+    ["B", "None", "n/a", "n/a", "Reference configuration"],
     ["E1", "Learning rate", "1e-3", "1e-4", "Under-fitting / slower convergence?"],
     ["E2", "Learning rate", "1e-3", "1e-2", "Instability / overshooting?"],
     ["E3", "Batch size", "32", "128", "Fewer, smoother updates"],
@@ -61,11 +61,11 @@ const body = [
   ], [600, 1650, 1450, 2350, D.TEXT_W - 600 - 1650 - 1450 - 2350], "Planned baseline and experiment scenarios (one variable per scenario, same split).", { size: 17 }),
 
   H1("4. Planned Evaluation Metrics"),
-  P("Spam is treated as the positive class. Because only about 13% of messages are spam, accuracy alone is misleading — a model that always predicts \"ham\" already reaches ≈87% accuracy — so the main metric is the **F1-score of the spam class**, supported by:"),
-  bullet("**Precision** and the **false-positive rate (FPR)** — the share of legitimate messages wrongly flagged. Hiding a real message (e.g. a bank notification) is costly, so FPR must stay low."),
-  bullet("**Recall** — the share of spam caught; missed scams are the main risk for users."),
-  bullet("**Accuracy, PR-AUC and the confusion matrix** — PR-AUC is preferred over ROC-AUC for imbalanced data (Saito & Rehmsmeier, 2015)."),
-  bullet("**Cost metrics** — number of parameters, training time, model size and single-message CPU latency, to judge deployment suitability."),
+  P("Spam is treated as the positive class. Because only about 13% of messages are spam, accuracy alone is misleading (a model that always predicts \"ham\" already reaches ≈87% accuracy), so the main metric is the **F1-score of the spam class**, supported by:"),
+  bullet("**Precision** and the **false-positive rate (FPR)**, which is the share of legitimate messages wrongly flagged. Hiding a real message (e.g. a bank notification) is costly, so FPR must stay low."),
+  bullet("**Recall:** the share of spam caught; missed scams are the main risk for users."),
+  bullet("**Accuracy, PR-AUC and the confusion matrix:** PR-AUC is preferred over ROC-AUC for imbalanced data (Saito & Rehmsmeier, 2015)."),
+  bullet("**Cost metrics:** number of parameters, training time, model size and single-message CPU latency, to judge deployment suitability."),
   P("**Success criteria.** Test F1 ≥ 0.93 with FPR ≤ 1%; single-message inference < 100 ms on a laptop CPU; mean System Usability Scale (SUS) score ≥ 68 (\"above average\") in user testing."),
 
   H1("5. Deployment and User Testing Plan"),
@@ -77,5 +77,5 @@ const body = [
     .map((r) => P(r, { align: A.LEFT, indent: { left: 400, hanging: 400 }, after: 60, run: { size: 20 } })),
 ];
 
-D.save(D.makeDoc(body, "SpamShield — Project Proposal (Christopher Li, 2802418992)"),
+D.save(D.makeDoc(body, "SpamShield Project Proposal, Christopher Li (2802418992)"),
   `${D.ROOT}/report/proposal.docx`);

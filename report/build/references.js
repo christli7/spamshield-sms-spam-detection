@@ -10,7 +10,7 @@ module.exports = {
   hochreiter: "Hochreiter, S., & Schmidhuber, J. (1997). Long short-term memory. *Neural Computation, 9*(8), 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735",
   kim: "Kim, Y. (2014). Convolutional neural networks for sentence classification. In *Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing* (pp. 1746–1751). Association for Computational Linguistics. https://doi.org/10.3115/v1/D14-1181",
   kingma: "Kingma, D. P., & Ba, J. (2015). Adam: A method for stochastic optimization. In *Proceedings of the 3rd International Conference on Learning Representations (ICLR)*. https://arxiv.org/abs/1412.6980",
-  mishra: "Mishra, S., & Soni, D. (2023). DSmishSMS—A system to detect smishing SMS. *Neural Computing and Applications, 35*(7), 4975–4992. https://doi.org/10.1007/s00521-021-06305-y",
+  mishra: "Mishra, S., & Soni, D. (2023). DSmishSMS-A system to detect smishing SMS. *Neural Computing and Applications, 35*(7), 4975–4992. https://doi.org/10.1007/s00521-021-06305-y",
   pascanu: "Pascanu, R., Mikolov, T., & Bengio, Y. (2013). On the difficulty of training recurrent neural networks. In *Proceedings of the 30th International Conference on Machine Learning* (pp. 1310–1318). PMLR.",
   pennington: "Pennington, J., Socher, R., & Manning, C. D. (2014). GloVe: Global vectors for word representation. In *Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing* (pp. 1532–1543). Association for Computational Linguistics. https://doi.org/10.3115/v1/D14-1162",
   roy: "Roy, P. K., Singh, J. P., & Banerjee, S. (2020). Deep learning to filter SMS spam. *Future Generation Computer Systems, 102*, 524–533.",

@@ -2,8 +2,8 @@
 
 | File | Content |
 |---|---|
-| `proposal.pdf` / `.docx` | Assignment 1 — project proposal |
-| `progress_report.pdf` / `.docx` | Assignment 2 — progress report with initial experiments (B, E1, E2) |
+| `proposal.pdf` / `.docx` | Assignment 1: project proposal |
+| `progress_report.pdf` / `.docx` | Assignment 2: progress report with initial experiments (B, E1, E2) |
 | `technical_report.pdf` / `.docx` | Final technical report (10-section structure + appendices) |
 | `presentation.pptx` / `.pdf` | Final presentation slides with speaker notes |
 | `user_testing/` | Protocol, questionnaire (SUS + extra items), task messages, results template |

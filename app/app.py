@@ -23,7 +23,7 @@ FEEDBACK_LOG = ROOT / "outputs/logs/user_feedback.csv"
 MODEL_CARD = ROOT / "outputs/results/final_model_card.json"
 
 EXAMPLES = {
-    "— choose an example —": "",
+    "Choose an example...": "",
     "Prize claim (spam)": "WINNER!! You have been selected to receive a £900 prize reward! "
                           "To claim call 09061701461. Claim code KL341. Valid 12 hours only.",
     "Parcel delivery link (scam style)": "Your package could not be delivered due to an incomplete "
@@ -131,7 +131,7 @@ tab_single, tab_batch, tab_about = st.tabs(["Check a message", "Batch check (CSV
 # ---------------- single message ----------------
 with tab_single:
     choice = st.selectbox("Try an example", list(EXAMPLES))
-    if choice != "— choose an example —":
+    if choice != "Choose an example...":
         st.session_state["msg"] = EXAMPLES[choice]
     text = st.text_area("SMS message", key="msg", height=120,
                         placeholder="e.g. Congratulations! You've won a free cruise. Call now…")

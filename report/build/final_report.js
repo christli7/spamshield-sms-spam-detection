@@ -24,10 +24,10 @@ const ctx = {
 // author's manual analysis of each test error (matched by message prefix)
 const NOTES = [
   ["Check Out Choose Your Babe", "URL glued to text escaped the URL rule; garbled tokens are unknown"],
-  ["Bought one ringtone", "A user *complaining* about spam (forum post) — label noise; reads like ham"],
-  ["ASKED 3MOBILE", "Complaint about a phone bill, labelled spam — label noise"],
-  ["In The Simpsons Movie", "Premium quiz spam with no number, price or link — none of the learned cues"],
-  ["I (Career Tel)", "Service notification with \"FREE SMS\", \"remove\", \"sms NO\" — spam-like vocabulary; label debatable"],
+  ["Bought one ringtone", "A user *complaining* about spam (forum post): label noise; reads like ham"],
+  ["ASKED 3MOBILE", "Complaint about a phone bill, labelled spam (label noise)"],
+  ["In The Simpsons Movie", "Premium quiz spam with no number, price or link, so none of the learned cues apply"],
+  ["I (Career Tel)", "Service notification with \"FREE SMS\", \"remove\", \"sms NO\": spam-like vocabulary; label debatable"],
   ["Plz note: if anyone calling", "Forwarded chain warning: \"calling\", \"mobile\", \"sim card\" resemble spam"],
   ["Glad to see your reply", "Very short; \"reply\" is a strong spam cue (\"reply STOP\") and dominates"],
   ["Your daily text from me", "\"Your daily text\" matches subscription-spam phrasing"],
@@ -44,7 +44,7 @@ const probeOK = probeE2.filter((r) => (r.prob >= 0.5 ? 1 : 0) === r.y).length;
 
 const abstract = [
   new Paragraph({ alignment: A.CENTER, spacing: { after: 120 }, children: [new TextRun({ text: "Abstract", font: "Arial", bold: true, size: 26 })] }),
-  P(`Spam and scam text messages cost mobile users time and money, and users usually have to judge suspicious SMS on their own. This project builds **SpamShield**, an end-to-end deep learning system that classifies an English SMS as spam or legitimate, explains which words drove the decision, and runs in a Streamlit web application. Using the UCI SMS Spam Collection (5,574 messages, de-duplicated to 5,171 and split 70/15/15), a BiLSTM baseline was compared with nine single-variable scenarios — learning rate, batch size, optimizer, class weighting, pretrained GloVe embeddings, TextCNN and Transformer architectures, and noise augmentation — each trained with three seeds, plus a TF-IDF + logistic regression reference. Training was dominated by fast over-fitting, so best-validation checkpointing was essential; SGD at the baseline learning rate never left the trivial all-ham solution. The validation-selected model (BiLSTM, learning rate 1e-2) reaches test F1 ${D.f3(card.test_f1)} (precision ${D.f3(card.test_precision)}, recall ${D.f3(card.test_recall)}, false-positive rate ${D.pct(card.test_fpr, 2)}) with ~1 ms CPU latency; GloVe transfer learning gave the best mean test F1 (${D.pm(E6.test_f1, E6.test_f1_std)}), while the classical baseline was competitive (${D.f3(R0.test_f1)}). Robustness tests show graceful degradation under random obfuscation, but a probe of modern scam styles exposes strong concept drift (${probeOK}/24 correct) and shortcut learning, e.g. one-time-password messages flagged as spam. The system is useful as an explainable assistant for classic SMS spam but needs recent training data before real-world deployment.`, { after: 120 }),
+  P(`Spam and scam text messages cost mobile users time and money, and users usually have to judge suspicious SMS on their own. This project builds **SpamShield**, an end-to-end deep learning system that classifies an English SMS as spam or legitimate, explains which words drove the decision, and runs in a Streamlit web application. Using the UCI SMS Spam Collection (5,574 messages, de-duplicated to 5,171 and split 70/15/15), a BiLSTM baseline was compared with nine single-variable scenarios (learning rate, batch size, optimizer, class weighting, pretrained GloVe embeddings, TextCNN and Transformer architectures, and noise augmentation), each trained with three seeds, plus a TF-IDF + logistic regression reference. Training was dominated by fast over-fitting, so best-validation checkpointing was essential; SGD at the baseline learning rate never left the trivial all-ham solution. The validation-selected model (BiLSTM, learning rate 1e-2) reaches test F1 ${D.f3(card.test_f1)} (precision ${D.f3(card.test_precision)}, recall ${D.f3(card.test_recall)}, false-positive rate ${D.pct(card.test_fpr, 2)}) with ~1 ms CPU latency; GloVe transfer learning gave the best mean test F1 (${D.pm(E6.test_f1, E6.test_f1_std)}), while the classical baseline was competitive (${D.f3(R0.test_f1)}). Robustness tests show graceful degradation under random obfuscation, but a probe of modern scam styles exposes strong concept drift (${probeOK}/24 correct) and shortcut learning, e.g. one-time-password messages flagged as spam. The system is useful as an explainable assistant for classic SMS spam but needs recent training data before real-world deployment.`, { after: 120 }),
   P("**Keywords:** SMS spam detection, smishing, BiLSTM, TextCNN, Transformer, GloVe, transfer learning, concept drift, Streamlit.", { align: A.LEFT }),
   D.pageBreak(),
 ];
@@ -120,7 +120,7 @@ const toc = [
 
 const body = [
   ...D.coverPage("SpamShield", "Deep Learning-Based SMS Spam and Scam Detection for Everyday Mobile Phone Users", [
-    "**Christopher Li** — 2802418992", "Individual project", "COMP6826001 — Deep Learning",
+    "**Christopher Li** (2802418992)", "Individual project", "COMP6826001 Deep Learning",
     "School of Computer Science, BINUS University", "Odd Semester 2026/2027", "December 2026",
     "Repository: https://github.com/christli7/spamshield-sms-spam-detection"]),
   ...abstract,
@@ -128,5 +128,5 @@ const body = [
   ...content,
 ];
 
-D.save(D.makeDoc(body, "SpamShield — Technical Report (Christopher Li, 2802418992)"),
+D.save(D.makeDoc(body, "SpamShield Technical Report, Christopher Li (2802418992)"),
   `${D.ROOT}/report/technical_report.docx`);

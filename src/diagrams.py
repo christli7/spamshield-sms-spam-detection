@@ -45,10 +45,10 @@ def system_diagram(model_name="BiLSTM"):
                                 fc="#fafafa", ec="#dddddd", lw=1))
     ax.add_patch(FancyBboxPatch((0.1, 0.1), 9.8, 2.15, boxstyle="round,pad=0,rounding_size=0.05",
                                 fc="#fafafa", ec="#dddddd", lw=1))
-    ax.text(0.25, 4.3, "OFFLINE — training & experiments (src/, config/)", fontsize=9,
-            fontweight="bold", color=BLUE_E)
-    ax.text(0.25, 2.0, "ONLINE — Streamlit application (app/)", fontsize=9, fontweight="bold",
-            color=ORANGE_E)
+    ax.text(0.25, 4.3, "OFFLINE: training & experiments (src/, config/)", fontsize=9,
+            fontweight="bold", color=INK)
+    ax.text(0.25, 2.0, "ONLINE: Streamlit application (app/)", fontsize=9, fontweight="bold",
+            color=INK)
     y = 2.75
     h = 1.2
     items = [("UCI SMS Spam\nCollection", "5,574 msgs\n(data/raw)"),
@@ -80,7 +80,7 @@ def system_diagram(model_name="BiLSTM"):
     xs = 0.3 + 5 * (w + gap) + w / 2
     xm = 0.3 + 2 * (w + gap) + w / 2
     arrow(ax, xs, y - 0.02, xm + 0.25, y2 + h2 + 0.02, color=BLUE_E, ls="--")
-    ax.text(7.2, 2.33, "checkpoint: weights + vocab + config", fontsize=7.5, color=BLUE_E,
+    ax.text(7.2, 2.33, "checkpoint: weights + vocab + config", fontsize=7.5, color=INK,
             ha="center", va="center", bbox=dict(fc="white", ec="none", pad=1.5))
     fig.tight_layout()
     fig.savefig(resolve("outputs/plots/system_architecture.png"), dpi=200, bbox_inches="tight")

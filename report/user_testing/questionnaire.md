@@ -2,7 +2,7 @@
 
 Tester ID: ____   Age group: ☐ <25 ☐ 25–44 ☐ 45–59 ☐ 60+   Receives spam SMS: ☐ rarely ☐ monthly ☐ weekly ☐ daily
 
-## System Usability Scale (Brooke, 1996) — 1 = strongly disagree … 5 = strongly agree
+## System Usability Scale (Brooke, 1996): 1 = strongly disagree … 5 = strongly agree
 
 1. I think that I would like to use this system frequently.
 2. I found the system unnecessarily complex.

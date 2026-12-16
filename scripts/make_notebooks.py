@@ -16,7 +16,7 @@ import pandas as pd, numpy as np
 pd.set_option('display.max_colwidth', 120)"""
 
 exploration = [
-    ("md", "# Exploratory data analysis — SMS Spam Collection\nClass balance, duplicates, "
+    ("md", "# Exploratory data analysis: SMS Spam Collection\nClass balance, duplicates, "
            "length, surface cues that differ between the two source corpora, and the effect of the "
            "cleaning/tokenisation step."),
     ("code", SETUP),

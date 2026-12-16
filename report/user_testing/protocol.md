@@ -16,9 +16,9 @@ Message text is **not** stored (consent box unticked) unless the participant agr
 |---|---|---|
 | 0. Intro (1 min) | Explain purpose; consent; no right/wrong answers | Tester ID, age group |
 | 1. Baseline judgement (3 min) | Participant reads the 10 messages in `task_messages.csv` on paper **without** the app and marks each "spam" or "legit" + confidence 1–5 | Answers sheet |
-| 2. Task 1 — app check (4 min) | Participant checks the same 10 messages **with** the app, decides again, clicks 👍/👎 for each prediction | Answers sheet, app feedback log, time on task |
-| 3. Task 2 — own messages (2 min, optional) | Participant checks 2–3 of their own recent SMS | Feedback buttons only |
-| 4. Task 3 — batch mode (2 min) | Paste/upload the 10 messages in *Batch check* and download the CSV | Success yes/no, time, errors |
+| 2. Task 1: app check (4 min) | Participant checks the same 10 messages **with** the app, decides again, clicks 👍/👎 for each prediction | Answers sheet, app feedback log, time on task |
+| 3. Task 2: own messages (2 min, optional) | Participant checks 2–3 of their own recent SMS | Feedback buttons only |
+| 4. Task 3: batch mode (2 min) | Paste/upload the 10 messages in *Batch check* and download the CSV | Success yes/no, time, errors |
 | 5. Questionnaire (3 min) | SUS (10 items) + 4 extra Likert items + 2 open questions (`questionnaire.md`) | Form |
 
 ## Measures

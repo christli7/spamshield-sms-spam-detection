@@ -12,7 +12,7 @@ const ROOT = path.resolve(__dirname, "../..");
 const BODY_FONT = "Times New Roman";
 const HEAD_FONT = "Arial";
 const MONO = "Courier New";
-const ACCENT = "1F5FA8";
+const ACCENT = "000000"; // headings and kickers are black
 const PAGE_W = 11906, PAGE_H = 16838, MARGIN = 1300; // A4, ~0.9 inch margins
 const TEXT_W = PAGE_W - 2 * MARGIN;
 
@@ -139,13 +139,13 @@ function styles() {
     default: { document: { run: { font: BODY_FONT, size: 22 } } },
     paragraphStyles: [
       { id: "Heading1", name: "Heading 1", basedOn: "Normal", next: "Normal", quickFormat: true,
-        run: { size: 28, bold: true, font: HEAD_FONT, color: ACCENT },
+        run: { size: 30, bold: true, font: HEAD_FONT, color: "000000" },
         paragraph: { spacing: { before: 280, after: 120 }, keepNext: true, outlineLevel: 0 } },
       { id: "Heading2", name: "Heading 2", basedOn: "Normal", next: "Normal", quickFormat: true,
-        run: { size: 24, bold: true, font: HEAD_FONT, color: "222222" },
+        run: { size: 24, bold: true, font: HEAD_FONT, color: "000000" },
         paragraph: { spacing: { before: 200, after: 80 }, keepNext: true, outlineLevel: 1 } },
       { id: "Heading3", name: "Heading 3", basedOn: "Normal", next: "Normal", quickFormat: true,
-        run: { size: 22, bold: true, italics: true, font: HEAD_FONT, color: "333333" },
+        run: { size: 22, bold: true, italics: true, font: HEAD_FONT, color: "000000" },
         paragraph: { spacing: { before: 140, after: 60 }, keepNext: true, outlineLevel: 2 } },
     ],
   };
@@ -178,7 +178,7 @@ function footer(label) {
 function titleBlock(kicker, title, subtitle, metaRows) {
   const out = [
     new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 },
-      children: [new TextRun({ text: kicker, font: HEAD_FONT, size: 20, color: ACCENT, bold: true })] }),
+      children: [new TextRun({ text: kicker, font: HEAD_FONT, size: 20, color: ACCENT, bold: true, characterSpacing: 20 })] }),
     new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 },
       children: [new TextRun({ text: title, font: HEAD_FONT, size: 34, bold: true })] }),
   ];
@@ -192,7 +192,7 @@ function coverPage(title, subtitle, lines) {
   const kids = [
     spacer(1400),
     new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 },
-      children: [new TextRun({ text: "COMP6826001 — DEEP LEARNING · FINAL PROJECT", font: HEAD_FONT, size: 22, color: ACCENT, bold: true })] }),
+      children: [new TextRun({ text: "COMP6826001 DEEP LEARNING · FINAL PROJECT", font: HEAD_FONT, size: 22, color: ACCENT, bold: true, characterSpacing: 20 })] }),
     new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 200 },
       children: [new TextRun({ text: "Technical Report", font: HEAD_FONT, size: 24, color: "444444" })] }),
     new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 },

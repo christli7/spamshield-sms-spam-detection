@@ -48,7 +48,7 @@ async function icon(Comp, color, size = 256) {
   const pres = new pptxgen();
   pres.layout = "LAYOUT_WIDE"; // 13.33 x 7.5 in
   pres.author = "Christopher Li";
-  pres.title = "SpamShield — Final Presentation";
+  pres.title = "SpamShield: Final Presentation";
   pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
   const C = pres.SchemeColor;
 
@@ -108,7 +108,7 @@ async function icon(Comp, color, size = 256) {
   sl.addText("Deep learning–based SMS spam & scam detection for everyday phone users", { placeholder: "body" });
   sl.addText([
     { text: "Christopher Li · 2802418992", options: { bold: true, breakLine: true } },
-    { text: "COMP6826001 Deep Learning — Final Project", options: { breakLine: true } },
+    { text: "COMP6826001 Deep Learning, Final Project", options: { breakLine: true } },
     { text: "BINUS University · Odd semester 2026/2027" },
   ], { x: 0.8, y: 5.3, w: 8, h: 1.1, fontSize: 16, color: C.background1, margin: 0, isTextBox: true, objectName: "presenter" });
   sl.addShape(pres.shapes.OVAL, { x: 9.55, y: 1.75, w: 3.1, h: 3.1, fill: { color: "13315C" }, line: { type: "none" }, objectName: "emblem circle" });
@@ -117,12 +117,12 @@ async function icon(Comp, color, size = 256) {
 
   // ---------- 2. Problem ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Introduction" });
-  sl.addText("Text scams are growing — and users judge them alone", { placeholder: "title" });
+  sl.addText("Text scams are growing, and users judge them alone", { placeholder: "title" });
   sl.addText("$470M", { x: 0.6, y: 1.7, w: 4.6, h: 1.3, fontSize: 72, bold: true, color: C.accent1, margin: 0, isTextBox: true, fontFace: "Arial", objectName: "big stat" });
-  sl.addText("reported losses to scams that started with a text message (U.S., 2024) — more than 5× the 2020 figure", { x: 0.6, y: 3.05, w: 4.4, h: 1.0, fontSize: 16, color: C.text1, margin: 0, isTextBox: true, objectName: "stat label" });
+  sl.addText("reported losses to scams that started with a text message (U.S., 2024), more than 5× the 2020 figure", { x: 0.6, y: 3.05, w: 4.4, h: 1.0, fontSize: 16, color: C.text1, margin: 0, isTextBox: true, objectName: "stat label" });
   sl.addText("Most reported: fake parcel-delivery problems, fake bank alerts, unpaid-toll links", { x: 0.6, y: 4.25, w: 4.4, h: 0.8, fontSize: 14, italic: true, color: C.accent6, margin: 0, isTextBox: true, objectName: "stat detail" });
   sl.addText("Source: U.S. Federal Trade Commission, Data Spotlight “Top text scams of 2024” (April 2025)", { x: 0.6, y: 6.35, w: 5, h: 0.4, fontSize: 10, color: C.accent6, margin: 0, isTextBox: true, objectName: "source" });
-  iconCard(sl, 5.6, 1.55, 7.1, 1.55, ic.users, C.accent3, "Who has the problem?", "Everyday smartphone users — especially less tech-savvy people such as older family members.", "who");
+  iconCard(sl, 5.6, 1.55, 7.1, 1.55, ic.users, C.accent3, "Who has the problem?", "Everyday smartphone users, especially less tech-savvy people such as older family members.", "who");
   iconCard(sl, 5.6, 3.3, 7.1, 1.55, ic.warn, C.accent1, "What is the problem?", "Every suspicious SMS must be judged manually; keyword blocklists miss reworded or misspelled spam.", "problem");
   iconCard(sl, 5.6, 5.05, 7.1, 1.55, ic.check, C.accent2, "Goal", "A model that flags spam, shows which words drove the decision, and answers in milliseconds.", "goal");
   sl.addNotes("Text scams are a real and growing problem: the FTC reports 470 million dollars in losses in 2024, five times more than in 2020. The people most at risk have to judge each message alone, and simple keyword filters are easy to evade. So the goal is a model that flags spam, explains itself and runs instantly.");
@@ -136,7 +136,7 @@ async function icon(Comp, color, size = 256) {
   // ---------- 4. Data ----------
   pres.addSection({ title: "Data and model" });
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Data and model" });
-  sl.addText("Data: 5,574 real SMS — with a few traps", { placeholder: "title" });
+  sl.addText("Data: 5,574 real SMS, with a few traps", { placeholder: "title" });
   sl.addChart(pres.charts.BAR, [
     { name: "raw", labels: ["ham", "spam"], values: [4827, 747] },
     { name: "after de-dup", labels: ["ham", "spam"], values: [4518, 653] },
@@ -144,11 +144,11 @@ async function icon(Comp, color, size = 256) {
     showValue: true, dataLabelPosition: "outEnd", dataLabelFontSize: 12, dataLabelColor: HEX.ink, dataLabelFormatCode: "#,##0",
     showLegend: true, legendPos: "t", showTitle: true, title: "UCI SMS Spam Collection (CC BY 4.0)", titleFontSize: 14, titleColor: HEX.ink,
     valAxisHidden: true, ...chartText, objectName: "class distribution chart" });
-  sl.addText(`Split (stratified, seed 42): train 3,619 · validation 776 · test 776 — 12.6% spam in each`, { x: 0.6, y: 6.15, w: 5.4, h: 0.6, fontSize: 13, color: C.accent6, margin: 0, isTextBox: true, objectName: "split" });
-  iconCard(sl, 6.4, 1.45, 6.3, 1.6, ic.copy, C.accent3, `${eda.dup_removed} exact duplicates (7.2%)`, "Removed before splitting — otherwise identical messages leak into the test set.", "dups");
+  sl.addText(`Split (stratified, seed 42): train 3,619 · validation 776 · test 776; 12.6% spam in each`, { x: 0.6, y: 6.15, w: 5.4, h: 0.6, fontSize: 13, color: C.accent6, margin: 0, isTextBox: true, objectName: "split" });
+  iconCard(sl, 6.4, 1.45, 6.3, 1.6, ic.copy, C.accent3, `${eda.dup_removed} exact duplicates (7.2%)`, "Removed before splitting; otherwise identical messages would leak into the test set.", "dups");
   iconCard(sl, 6.4, 3.25, 6.3, 1.6, ic.balance, C.accent4, "Only 12.6% spam", "Always answering “ham” gives 87% accuracy → F1 for the spam class is the main metric.", "imbalance");
   iconCard(sl, 6.4, 5.05, 6.3, 1.6, ic.flag, C.accent1, "Source artefacts → bias", "Placeholder “<#>”: 197 ham / 0 spam; Singlish “lah, lor”: 163 / 0. Placeholders mapped to a number token.", "artefacts");
-  sl.addNotes("The dataset is the UCI SMS Spam Collection: 5,574 English messages, about 13 percent spam. Three traps: 403 exact duplicates, which I removed before splitting to prevent leakage; class imbalance, which makes accuracy misleading; and source artefacts — ham and spam come from different corpora, so an anonymisation placeholder and Singapore-English particles appear only in ham. I neutralised the placeholder; the dialect cue remains a documented limitation.");
+  sl.addNotes("The dataset is the UCI SMS Spam Collection: 5,574 English messages, about 13 percent spam. Three traps: 403 exact duplicates, which I removed before splitting to prevent leakage; class imbalance, which makes accuracy misleading; and source artefacts: ham and spam come from different corpora, so an anonymisation placeholder and Singapore-English particles appear only in ham. I neutralised the placeholder; the dialect cue remains a documented limitation.");
 
   // ---------- 5. Preprocessing ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Data and model" });
@@ -171,7 +171,7 @@ async function icon(Comp, color, size = 256) {
     { text: " prize reward ! to claim call " }, { text: "xxphone", options: { bold: true, color: C.accent1 } },
     { text: " claim code kl341 valid " }, { text: "xxnum", options: { bold: true, color: C.accent1 } }, { text: " hours only" },
   ], { x: 0.9, y: 5.75, w: 11.5, h: 0.8, fontSize: 15, color: C.text1, fontFace: "Courier New", margin: 0, isTextBox: true, objectName: "example tokens" });
-  sl.addNotes("Preprocessing is deliberately simple and identical in training and in the app. Type tokens keep the useful information — there is a phone number or a link — without memorising specific numbers. The vocabulary is built only from the training split. Everything is lower-cased, and messages are cut at 64 tokens, which covers 99.5 percent of them.");
+  sl.addNotes("Preprocessing is deliberately simple and identical in training and in the app. Type tokens keep the useful information (that there is a phone number or a link) without memorising specific numbers. The vocabulary is built only from the training split. Everything is lower-cased, and messages are cut at 64 tokens, which covers 99.5 percent of them.");
 
   // ---------- 6. Model ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Data and model" });
@@ -200,7 +200,7 @@ async function icon(Comp, color, size = 256) {
   stat(sl, 8.8, 1.5, 3.9, "30", "training runs (10 scenarios × seeds 42, 43, 44)", C.text2, "runs");
   stat(sl, 8.8, 3.0, 3.9, "1 split", "identical train/val/test files for every run", C.text2, "split");
   stat(sl, 8.8, 4.5, 3.9, "val only", "model selection uses validation F1; test is for reporting", C.accent1, "selection");
-  sl.addNotes("Each scenario changes exactly one variable relative to the baseline, and every scenario runs with three seeds on the same split — thirty runs in total, plus the classical reference. The deployed model is chosen on validation F1 only; the test set is only used for reporting.");
+  sl.addNotes("Each scenario changes exactly one variable relative to the baseline, and every scenario runs with three seeds on the same split: thirty runs in total, plus the classical reference. The deployed model is chosen on validation F1 only; the test set is only used for reporting.");
 
   // ---------- 8. Training behaviour ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Experiments and results" });
@@ -222,7 +222,7 @@ async function icon(Comp, color, size = 256) {
     sl.addText(t, { x: 8.75, y, w: 4, h: 0.42, fontSize: 16, bold: true, color: C.text2, margin: 0, isTextBox: true, objectName: `takeaway ${i + 1} title` });
     sl.addText(d, { x: 8.75, y: y + 0.42, w: 4, h: 0.8, fontSize: 13, color: C.text1, margin: 0, valign: "top", isTextBox: true, objectName: `takeaway ${i + 1} text` });
   });
-  sl.addNotes("Over-fitting dominates: with 3,600 messages the network memorises the training set within a few epochs, so keeping the best-validation epoch matters. A small learning rate under-fits — for five epochs the model only predicts ham, the majority class. A large learning rate converges in two or three epochs without instability because of gradient clipping. And plain SGD with the same learning rate never learns at all: optimizer and learning rate must be tuned together.");
+  sl.addNotes("Over-fitting dominates: with 3,600 messages the network memorises the training set within a few epochs, so keeping the best-validation epoch matters. A small learning rate under-fits: for five epochs the model only predicts ham, the majority class. A large learning rate converges in two or three epochs without instability because of gradient clipping. And plain SGD with the same learning rate never learns at all: optimizer and learning rate must be tuned together.");
 
   // ---------- 9. Results ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Experiments and results" });
@@ -237,10 +237,10 @@ async function icon(Comp, color, size = 256) {
       showLegend: false, showTitle: true, title: "Test F1 for spam (mean of 3 seeds; axis from 0.90)", titleFontSize: 14, titleColor: HEX.ink, ...chartText, objectName: "test F1 chart" });
   sl.addText("SGD (E4) = 0.000, not shown", { x: 0.6, y: 6.6, w: 5, h: 0.3, fontSize: 11, color: C.accent6, margin: 0, isTextBox: true, objectName: "chart note" });
   stat(sl, 8.6, 1.4, 4.1, f3(s("E6").test_f1), `GloVe transfer learning: best and most consistent (±${f3(s("E6").test_f1_std)})`, C.accent2, "glove");
-  stat(sl, 8.6, 2.85, 4.1, f3(s("R0").test_f1), "TF-IDF + logistic regression — trains in 0.2 s, fewest false alarms", C.accent4, "tfidf", 40);
+  stat(sl, 8.6, 2.85, 4.1, f3(s("R0").test_f1), "TF-IDF + logistic regression: trains in 0.2 s, fewest false alarms", C.accent4, "tfidf", 40);
   stat(sl, 8.6, 4.3, 4.1, f3(s("E2").test_f1), "lr 1e-2: best on validation → deployed (val F1 " + f3(s("E2").val_f1) + ")", C.accent3, "deployed");
   stat(sl, 8.6, 5.75, 4.1, f3(s("E8").test_f1), "Transformer from scratch: too data-hungry for 3.6k messages", C.accent1, "transformer", 32);
-  sl.addNotes("All successful deep models land between 0.92 and 0.96 F1. GloVe transfer learning is the best and most consistent on test data. But the classical TF-IDF model reaches 0.953 in a fifth of a second — so on this benchmark deep learning only matches or slightly beats a linear model. The validation set preferred the learning-rate 1e-2 model, so that is what I deployed; I did not switch to GloVe based on test scores because that would bias the test estimate. The Transformer and class weighting made things worse.");
+  sl.addNotes("All successful deep models land between 0.92 and 0.96 F1. GloVe transfer learning is the best and most consistent on test data. But the classical TF-IDF model reaches 0.953 in a fifth of a second, so on this benchmark deep learning only matches or slightly beats a linear model. The validation set preferred the learning-rate 1e-2 model, so that is what I deployed; I did not switch to GloVe based on test scores because that would bias the test estimate. The Transformer and class weighting made things worse.");
 
   // ---------- 10. Final model ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Experiments and results" });
@@ -257,14 +257,14 @@ async function icon(Comp, color, size = 256) {
   const th = sweep.map((r) => (Math.round(r.threshold * 100) % 10 === 0 ? r.threshold.toFixed(1) : " "));
   sl.addChart(pres.charts.LINE, [{ name: "precision", labels: th, values: sweep.map((r) => +r.precision.toFixed(3)) }, { name: "recall", labels: th, values: sweep.map((r) => +r.recall.toFixed(3)) }],
     { x: 6.4, y: 3.0, w: 6.4, h: 3.75, chartColors: [HEX.blue, HEX.red], lineSize: 2.5, lineDataSymbol: "none", valAxisMinVal: 0.84, valAxisMaxVal: 1.0, valAxisLabelFormatCode: "0.00",
-      showLegend: true, legendPos: "b", showTitle: true, title: "Threshold trade-off (validation) — adjustable in the app", titleFontSize: 13, titleColor: HEX.ink, ...chartText, showCatAxisTitle: true, catAxisTitle: "decision threshold", catAxisTitleFontSize: 12, catAxisTitleColor: "5C6B7A", objectName: "threshold chart" });
+      showLegend: true, legendPos: "b", showTitle: true, title: "Threshold trade-off (validation), adjustable in the app", titleFontSize: 13, titleColor: HEX.ink, ...chartText, showCatAxisTitle: true, catAxisTitle: "decision threshold", catAxisTitleFontSize: 12, catAxisTitleColor: "5C6B7A", objectName: "threshold chart" });
   sl.addNotes(`On the 776 test messages the deployed model catches ${card.test_tp} of 98 spam messages, misses ${card.test_fn}, and wrongly flags ${card.test_fp} of 678 legitimate ones. It answers in about a millisecond on a CPU and the file is 1.6 megabytes. The threshold curve shows a wide flat optimum, so the app exposes the threshold as a slider: cautious users can raise it to get fewer false alarms.`);
 
   // ---------- 11. Errors & robustness ----------
   pres.addSection({ title: "Analysis and real-world fit" });
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Analysis and real-world fit" });
   sl.addText("Where it fails: surface cues and label noise", { placeholder: "title" });
-  iconCard(sl, 0.6, 1.4, 6.0, 1.65, ic.tag, C.accent4, "Label noise", "2 of 4 “missed spam” are users complaining about spam — they read like normal chat.", "noise");
+  iconCard(sl, 0.6, 1.4, 6.0, 1.65, ic.tag, C.accent4, "Label noise", "2 of 4 “missed spam” are users complaining about spam; they read like normal chat.", "noise");
   iconCard(sl, 0.6, 3.2, 6.0, 1.65, ic.search, C.accent1, "Spam without the usual cues", "A quiz scam with no number, price or link → P(spam) = 0.003.", "nocues");
   iconCard(sl, 0.6, 5.0, 6.0, 1.65, ic.warn, C.accent3, "Ham with marketing words", "“Glad to see your reply.” → 0.95: one cue word (“reply”) dominates a short message.", "marketing");
   const conds = ["clean", "mixed", "mixed_50", "mixed_100"];
@@ -273,13 +273,13 @@ async function icon(Comp, color, size = 256) {
       valAxisMinVal: 0.86, valAxisMaxVal: 0.98, valAxisLabelFormatCode: "0.00", showLegend: true, legendPos: "b", showTitle: true,
       title: "Recall when words are obfuscated (fr33, typos)", titleFontSize: 13, titleColor: HEX.ink, showCatAxisTitle: true, catAxisTitle: "share of eligible words obfuscated", catAxisTitleFontSize: 12, catAxisTitleColor: "5C6B7A", ...chartText, objectName: "robustness chart" });
   sl.addText(`Graceful degradation (recall ${f3(rb("E2", "clean").recall_mean)} → ${f3(rb("E2", "mixed_100").recall_mean)}); augmentation (E9) did not help.`, { x: 6.9, y: 6.1, w: 5.9, h: 0.6, fontSize: 13, color: C.accent6, margin: 0, isTextBox: true, objectName: "robustness note" });
-  sl.addNotes("Looking at all eight test errors: half of the missed spam are actually complaints about spam copied from a forum — label noise. Spam without numbers, prices or links slips through, and short legitimate messages with a single marketing word get flagged. The model relies on surface cues. Against obfuscation like 'fr33' or typos, recall drops gradually from 0.956 to 0.905 because spam carries redundant cues; noise augmentation did not help because obfuscated words simply become unknown tokens.");
+  sl.addNotes("Looking at all eight test errors: half of the missed spam are actually complaints about spam copied from a forum, which is label noise. Spam without numbers, prices or links slips through, and short legitimate messages with a single marketing word get flagged. The model relies on surface cues. Against obfuscation like 'fr33' or typos, recall drops gradually from 0.956 to 0.905 because spam carries redundant cues; noise augmentation did not help because obfuscated words simply become unknown tokens.");
 
   // ---------- 12. Real world ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Analysis and real-world fit" });
   sl.addText("Real world: it catches 2011 spam, not 2024 scams", { placeholder: "title" });
   sl.addText(`${probeOK}/24`, { x: 0.6, y: 1.4, w: 3.2, h: 1.1, fontSize: 60, bold: true, color: C.accent1, margin: 0, isTextBox: true, fontFace: "Arial", objectName: "probe stat" });
-  sl.addText("correct on author-written modern messages (vs 98.9% on the test set) — a qualitative concept-drift probe", { x: 0.6, y: 2.5, w: 5.6, h: 0.8, fontSize: 14, color: C.text1, margin: 0, isTextBox: true, objectName: "probe label" });
+  sl.addText("correct on author-written modern messages (vs 98.9% on the test set), a qualitative concept-drift probe", { x: 0.6, y: 2.5, w: 5.6, h: 0.8, fontSize: 14, color: C.text1, margin: 0, isTextBox: true, objectName: "probe label" });
   const chip = (x, y, w, txt, fill, color, name) => {
     sl.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w, h: 0.48, rectRadius: 0.1, fill: { color: fill }, line: { type: "none" }, objectName: name + " chip" });
     sl.addText(txt, { x: x + 0.12, y, w: w - 0.24, h: 0.48, fontSize: 13, color, valign: "middle", margin: 0, isTextBox: true, objectName: name + " text" });
@@ -293,12 +293,12 @@ async function icon(Comp, color, size = 256) {
   sl.addText("6-digit OTP code → “phone number” token → learned shortcut", { x: 3.7, y: 5.1, w: 2.7, h: 0.9, fontSize: 12, italic: true, color: C.accent6, margin: 0, isTextBox: true, objectName: "otp note" });
   const verdicts = [
     [ic.check, C.accent2, "Performance", "F1 0.96, < 1% false alarms on in-distribution SMS"],
-    [ic.bolt, C.accent2, "Cost", `~${lat.E2.latency_ms_mean.toFixed(0)} ms, ${lat.E2.size_mb.toFixed(1)} MB, CPU only — fits a phone or a free host`],
+    [ic.bolt, C.accent2, "Cost", `~${lat.E2.latency_ms_mean.toFixed(0)} ms, ${lat.E2.size_mb.toFixed(1)} MB, CPU only; fits a phone or a free host`],
     [ic.warn, C.accent4, "Robustness", "degrades gracefully under random obfuscation"],
     [ic.clock, C.accent1, "Drift", "misses modern scam styles → needs recent, local data"],
   ];
   verdicts.forEach(([img, col, t, d], i) => iconCard(sl, 6.8, 1.35 + i * 1.37, 5.9, 1.25, img, col, t, d, "verdict " + i));
-  sl.addNotes(`To test real-world suitability I wrote 24 messages in the style of today's common scams and legitimate notifications. They are clearly labelled as author-written, so this is a qualitative probe. The model gets ${probeOK} of 24 right: it misses the parcel-delivery scam — the most reported text scam of 2024 — and flags a one-time password, because the six-digit code looks like a phone number, its strongest learned cue. So: performance and cost are fine, robustness is acceptable, but concept drift means it needs recent data before real deployment.`);
+  sl.addNotes(`To test real-world suitability I wrote 24 messages in the style of today's common scams and legitimate notifications. They are clearly labelled as author-written, so this is a qualitative probe. The model gets ${probeOK} of 24 right: it misses the parcel-delivery scam, the most reported text scam of 2024, and flags a one-time password, because the six-digit code looks like a phone number, its strongest learned cue. So: performance and cost are fine, robustness is acceptable, but concept drift means it needs recent data before real deployment.`);
 
   // ---------- 13. Demo ----------
   pres.addSection({ title: "Application" });
@@ -318,7 +318,7 @@ async function icon(Comp, color, size = 256) {
   iconCard(sl, 0.6, 1.4, 6.0, 5.3, ic.clip, C.accent3, "User testing (8–10 people)",
     "Everyday users (incl. 2+ aged 45+) and students, ~15 min each.\n\n1. Judge 10 messages without the app\n2. Judge them again with the app (4 are deliberate model errors → measures over-trust)\n3. Own messages (optional, nothing stored)\n4. Batch mode\n\nMeasures: task success, time, decisions before vs. after, SUS score, usefulness / trust / explanation clarity.\n\nResults: to be added after the sessions.", "testing");
   iconCard(sl, 6.85, 1.4, 5.85, 5.3, ic.robot, C.accent2, "How AI (Claude) was used",
-    "Scoping, coding, analysis and drafting — logged in the report.\n\nVerified by: re-running code, smoke tests, scikit-learn metrics, reading every error, numbers inserted from result files.\n\nCaught: a regex that broke “fr33”, a saturated explanation method, an over-mild robustness test, and an AI-drafted log entry that hadn't happened.", "ai");
+    "Scoping, coding, analysis and drafting, all logged in the report.\n\nVerified by: re-running code, smoke tests, scikit-learn metrics, reading every error, numbers inserted from result files.\n\nCaught: a regex that broke “fr33”, a saturated explanation method, an over-mild robustness test, and an AI-drafted log entry that hadn't happened.", "ai");
   sl.addNotes("User testing will compare people's decisions with and without the app, using ten messages of which four are deliberate model errors, so I can see whether people over-trust the app. I'll measure task success, time and the System Usability Scale. AI was used throughout as an assistant; every output was verified by re-running code and checking numbers against the logs, and the errors it introduced are listed in the report.");
 
   // ---------- 15. Takeaways ----------
@@ -328,7 +328,7 @@ async function icon(Comp, color, size = 256) {
   const tks = [
     ["Over-fitting dominates", "best-validation checkpointing matters more than architecture choice"],
     ["Transfer learning helps", `GloVe gave the best, most stable test F1 (${f3(s("E6").test_f1)})`],
-    ["Deep learning ≈ TF-IDF here", "a linear model is competitive and far cheaper — choose by deployment needs"],
+    ["Deep learning ≈ TF-IDF here", "a linear model is competitive and far cheaper, so choose by deployment needs"],
     ["Drift is the real risk", "great on 2011 spam, weak on 2024 scams → collect recent (incl. Indonesian) data"],
   ];
   tks.forEach(([t, d], i) => {
@@ -337,9 +337,9 @@ async function icon(Comp, color, size = 256) {
     sl.addText(t, { x: x + 0.8, y, w: 4.9, h: 0.55, fontSize: 20, bold: true, color: C.background1, margin: 0, isTextBox: true, objectName: `takeaway ${i + 1} title` });
     sl.addText(d, { x: x + 0.8, y: y + 0.6, w: 4.9, h: 1.0, fontSize: 15, color: C.accent5, margin: 0, valign: "top", isTextBox: true, objectName: `takeaway ${i + 1} text` });
   });
-  sl.addText("Thank you — questions?", { x: 0.8, y: 5.75, w: 7, h: 0.6, fontSize: 24, bold: true, color: C.background1, margin: 0, isTextBox: true, objectName: "thanks" });
+  sl.addText("Thank you! Questions?", { x: 0.8, y: 5.75, w: 7, h: 0.6, fontSize: 24, bold: true, color: C.background1, margin: 0, isTextBox: true, objectName: "thanks" });
   sl.addText("github.com/christli7/spamshield-sms-spam-detection", { x: 0.8, y: 6.35, w: 8, h: 0.45, fontSize: 15, color: C.accent5, margin: 0, isTextBox: true, objectName: "repo link" });
-  sl.addNotes("To sum up: over-fitting dominates training, so checkpoint selection matters most; pretrained GloVe embeddings gave the best and most stable results; on this benchmark a classical TF-IDF model is about as good and much cheaper; and the real risk is concept drift — the model needs recent data, including Indonesian messages, before it can protect real users. Thank you, I'm happy to take questions.");
+  sl.addNotes("To sum up: over-fitting dominates training, so checkpoint selection matters most; pretrained GloVe embeddings gave the best and most stable results; on this benchmark a classical TF-IDF model is about as good and much cheaper; and the real risk is concept drift: the model needs recent data, including Indonesian messages, before it can protect real users. Thank you, I'm happy to take questions.");
 
   const out = path.join(ROOT, "report/presentation.pptx");
   await pres.writeFile({ fileName: out });

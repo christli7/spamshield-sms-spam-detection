@@ -1,6 +1,6 @@
-# SpamShield — Deep Learning SMS Spam & Scam Detection
+# SpamShield: Deep Learning SMS Spam & Scam Detection
 
-**COMP6826001 Deep Learning — Final Project (BINUS University, odd semester 2026/2027)**
+**COMP6826001 Deep Learning, Final Project (BINUS University, odd semester 2026/2027)**
 Christopher Li · 2802418992 (individual project)
 
 SpamShield classifies an English SMS message as **spam** or **ham** (legitimate), shows the spam
@@ -37,7 +37,7 @@ Full analysis: [`report/technical_report.pdf`](report/technical_report.pdf).
 
 ```
 data/            raw/ (UCI file), processed/ (train/val/test), probe/ (author-written drift probe)
-notebooks/       exploration.ipynb (EDA), experiments.ipynb (results review) — both executed
+notebooks/       exploration.ipynb (EDA), experiments.ipynb (results review), both executed
 src/             preprocessing, data_loader, model, train, run_experiments, evaluate,
                  baseline_classical, robustness, analysis, finalize, diagrams, utils
 config/          config.yaml (baseline) + experiments.yaml (one override per scenario)
