@@ -109,8 +109,9 @@ def elapsed(ut: dict, step: int) -> float:
 # ---------------------------------------------------------------- participant flow
 def render(det, token_html) -> None:
     st.markdown("""<style>
-    .ut-msg {background:#f4f6f9;border-radius:10px;padding:10px 14px;margin:14px 0 6px 0;font-size:1.02rem}
-    .ut-id {display:inline-block;background:#0b2545;color:#fff;border-radius:6px;padding:0 7px;margin-right:9px;
+    .ut-msg {background:rgba(128,128,128,0.12);border:1px solid rgba(128,128,128,0.28);color:inherit;
+             border-radius:10px;padding:10px 14px;margin:14px 0 6px 0;font-size:1.02rem}
+    .ut-id {display:inline-block;background:#2e6fbf;color:#fff;border-radius:6px;padding:0 7px;margin-right:9px;
             font-size:.82rem;font-weight:600}
     .ut-verdict {border-radius:8px;padding:6px 12px;margin:4px 0 6px 0;font-size:.95rem}
     </style>""", unsafe_allow_html=True)

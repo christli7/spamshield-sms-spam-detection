@@ -41,16 +41,20 @@ SAFETY_TIPS = ("**Stay safe:** do not click links or call numbers in this messag
 st.set_page_config(page_title="SpamShield · SMS spam detector", page_icon="🛡️", layout="wide")
 st.markdown("""
 <style>
+/* Colours are translucent tints or inherit the theme's text colour, so every element is
+   readable in both Streamlit's light and dark themes. */
 .block-container {padding-top: 2rem; max-width: 1150px;}
-.verdict {border-radius: 14px; padding: 18px 22px; margin: 6px 0 14px 0;}
+.verdict {border-radius: 14px; padding: 18px 22px; margin: 6px 0 14px 0; color: inherit;}
 .verdict h2 {margin: 0 0 4px 0; font-size: 1.6rem;}
-.verdict p {margin: 0; font-size: 0.98rem;}
-.spam {background: #fdecec; border: 1px solid #f3b4b4; color: #7a1414;}
-.ham {background: #e9f7ef; border: 1px solid #a9dcbf; color: #135c33;}
-.tok {display: inline-block; padding: 2px 6px; margin: 2px 2px; border-radius: 6px;
+.verdict p {margin: 0; font-size: 0.98rem; color: inherit;}
+.spam {background: rgba(229, 72, 77, 0.13); border: 1px solid rgba(229, 72, 77, 0.55);}
+.ham {background: rgba(46, 160, 105, 0.13); border: 1px solid rgba(46, 160, 105, 0.55);}
+.verdict.spam h2, .verdict.spam b {color: #e5484d !important;}
+.verdict.ham h2, .verdict.ham b {color: #2ea069 !important;}
+.tok {display: inline-block; padding: 2px 6px; margin: 2px 2px; border-radius: 6px; color: inherit;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92rem;}
-.unk {text-decoration: underline dotted #888;}
-.legend {font-size: 0.85rem; color: #555;}
+.unk {text-decoration: underline dotted; text-decoration-color: rgba(128, 128, 128, 0.9);}
+.legend {font-size: 0.85rem; opacity: 0.75;}
 </style>
 """, unsafe_allow_html=True)
 
@@ -79,10 +83,11 @@ def token_html(expl: list[tuple[str, float, bool]]) -> str:
     scale = max(0.5, max(abs(w) for _, w, _ in expl))
     spans = []
     for tok, w, known in expl:
-        a = min(1.0, abs(w) / scale) * 0.85
+        a = max(0.08, min(1.0, abs(w) / scale) * 0.85)
         colour = f"rgba(220,38,38,{a:.2f})" if w > 0 else f"rgba(22,163,74,{a:.2f})"
         cls = "tok" if known else "tok unk"
-        txt_colour = "white" if a > 0.55 else "#111"
+        # strong tint: white text; light tint: the theme's own text colour (dark or light mode)
+        txt_colour = "#ffffff" if a > 0.65 else "inherit"
         spans.append(f'<span class="{cls}" title="influence {w:+.2f} log-odds" '
                      f'style="background:{colour};color:{txt_colour}">{html.escape(tok)}</span>')
     return " ".join(spans)
