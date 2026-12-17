@@ -12,13 +12,24 @@ import json
 import os
 import time
 import uuid
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
+
+try:  # timestamps in Western Indonesia Time (WIB, UTC+7)
+    from zoneinfo import ZoneInfo
+
+    TZ = ZoneInfo("Asia/Jakarta")
+except Exception:  # noqa: BLE001 - no time-zone database on the server
+    TZ = timezone.utc
+
+
+def now_iso() -> str:
+    return datetime.now(TZ).isoformat(timespec="seconds")
 TASKS_FILE = ROOT / "report/user_testing/task_messages.csv"
 LOG_DIR = ROOT / "outputs/logs/user_testing"
 
@@ -33,7 +44,7 @@ SUS_ITEMS = [
     "I found the various functions in this system were well integrated.",
     "I thought there was too much inconsistency in this system.",
     "I would imagine that most people would learn to use this system very quickly.",
-    "I found the system very cumbersome to use.",
+    "I found the system very difficult to use.",
     "I felt very confident using the system.",
     "I needed to learn a lot of things before I could get going with this system.",
 ]
@@ -61,7 +72,7 @@ def msg_box(mid: str, text: str) -> str:
 
 def save(ut: dict) -> None:
     LOG_DIR.mkdir(parents=True, exist_ok=True)
-    ut["updated_at"] = datetime.now().isoformat(timespec="seconds")
+    ut["updated_at"] = now_iso()
     (LOG_DIR / f"{ut['session_id']}.json").write_text(
         json.dumps(ut, indent=2, ensure_ascii=False), encoding="utf-8")
 
@@ -90,9 +101,18 @@ def compute_scores(ut: dict) -> dict:
     return out
 
 
+def find_session(nim: str):
+    """Most recent saved session for this NIM (returns (unfinished, completed))."""
+    mine = [u for u in load_all() if u.get("nim") == nim]
+    mine.sort(key=lambda u: u.get("updated_at", ""))
+    unfinished = [u for u in mine if not u.get("completed")]
+    completed = [u for u in mine if u.get("completed")]
+    return (unfinished[-1] if unfinished else None), (completed[-1] if completed else None)
+
+
 def new_session() -> dict:
     return {"session_id": uuid.uuid4().hex[:10], "step": 0,
-            "created_at": datetime.now().isoformat(timespec="seconds")}
+            "created_at": now_iso()}
 
 
 def go(ut: dict, step: int) -> None:
@@ -149,8 +169,14 @@ def render(det, token_html) -> None:
             for e in errors:
                 st.error(e)
             if not errors:
+                unfinished, _ = find_session(nim.strip())
+                if unfinished is not None:
+                    # e.g. the page was reloaded mid-test: continue the same session
+                    unfinished["resumed"] = unfinished.get("resumed", 0) + 1
+                    st.session_state["ut"] = unfinished
+                    go(unfinished, unfinished.get("step", 1) or 1)
                 ut.update(name=name.strip(), nim=nim.strip(), spam_frequency=freq, consent=True,
-                          started_at=datetime.now().isoformat(timespec="seconds"))
+                          started_at=now_iso())
                 go(ut, 1)
 
     # ---- 1. Part A: judge the messages without the app
@@ -261,7 +287,7 @@ def render(det, token_html) -> None:
                 ut["comments"] = {"confusing": st.session_state.get("c_confusing", ""),
                                   "disagree": st.session_state.get("c_disagree", "")}
                 ut["questionnaire_time_s"] = elapsed(ut, 4)
-                ut["finished_at"] = datetime.now().isoformat(timespec="seconds")
+                ut["finished_at"] = now_iso()
                 ut["completed"] = True
                 go(ut, 5)
 
@@ -304,16 +330,25 @@ def flatten(ut: dict) -> dict:
         "task2_done": ut.get("task2", {}).get("done"), "task2_model_right": ut.get("task2", {}).get("model_right"),
         "sus_score": ut.get("sus_score"),
     }
-    for i, a in enumerate(ut.get("sus", []), 1):
-        row[f"sus_q{i}"] = a
-    row.update(ut.get("ratings", {}))
+    sus = ut.get("sus", [])
+    for i in range(1, 11):
+        row[f"sus_q{i}"] = sus[i - 1] if len(sus) >= i else None
+    for k in EXTRA_ITEMS:
+        row[k] = ut.get("ratings", {}).get(k)
     row["comment_confusing"] = ut.get("comments", {}).get("confusing", "")
     row["comment_disagree"] = ut.get("comments", {}).get("disagree", "")
     for part in ("partA", "partB"):
-        for mid, ans in ut.get(part, {}).items():
-            row[f"{part}_{mid}"] = ans["answer"]
-            row[f"{part}_{mid}_conf"] = ans["confidence"]
+        answers = ut.get(part, {})
+        for mid in [f"M{i:02d}" for i in range(1, 11)]:
+            row[f"{part}_{mid}"] = answers.get(mid, {}).get("answer")
+            row[f"{part}_{mid}_conf"] = answers.get(mid, {}).get("confidence")
+    row["resumed"] = ut.get("resumed", 0)
     return row
+
+
+def results_table(sessions: list[dict]) -> pd.DataFrame:
+    """One row per session, fixed columns; whole numbers stay whole (9, not 9.0)."""
+    return pd.DataFrame([flatten(s) for s in sessions]).convert_dtypes()
 
 
 def load_all() -> list[dict]:
@@ -351,22 +386,38 @@ def render_admin() -> None:
     if not sessions:
         st.info("No sessions recorded yet. Participants use the app address with ?mode=test")
         return
-    rows = pd.DataFrame([flatten(s) for s in sessions])
-    done = rows[rows.status == "completed"]
+    rows = results_table(sessions)
+    # one result per participant: the latest completed session of each NIM
+    done = (rows[rows.status == "completed"].sort_values("finished_at")
+            .drop_duplicates("nim", keep="last"))
+    unfinished = rows[(rows.status != "completed") & (~rows.nim.isin(done.nim))]
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Completed", f"{len(done)} / {len(rows)}")
+    c1.metric("Participants completed", f"{len(done)}")
+    if len(unfinished):
+        st.caption(f"{len(unfinished)} unfinished session(s) not counted in the summary.")
     if len(done):
         c2.metric("Mean SUS", f"{done.sus_score.mean():.1f}")
         c3.metric("Correct: without → with app",
                   f"{done.baseline_correct.mean():.1f} → {done.with_app_correct.mean():.1f}")
         c4.metric("Model errors corrected",
-                  f"{done.model_errors_corrected.sum():.0f} / {done.model_errors_shown.sum():.0f}")
+                  f"{done.model_errors_corrected.sum()} / {done.model_errors_shown.sum()}")
         st.write(f"Mean time Part A: {done.partA_time_s.mean():.0f} s · Part B: "
-                 f"{done.partB_time_s.mean():.0f} s · mean ratings: "
-                 + ", ".join(f"{k} {done[k].mean():.1f}" for k in EXTRA_ITEMS if k in done))
+                 f"{done.partB_time_s.mean():.0f} s")
+    st.subheader("Sessions")
     show = ["name", "nim", "status", "baseline_correct", "with_app_correct", "model_errors_corrected",
             "sus_score", "comment_confusing", "comment_disagree"]
     st.dataframe(rows[show], hide_index=True, width="stretch")
+    if len(done):
+        st.subheader("Questionnaire answers (1 = strongly disagree, 5 = strongly agree)")
+        likert = ["sus_q%d" % i for i in range(1, 11)] + list(EXTRA_ITEMS)
+        q = done[["name", "nim"] + likert].copy()
+        mean = {"name": "Mean", "nim": ""}
+        mean.update({c: round(float(done[c].mean()), 2) for c in likert})
+        q = pd.concat([q.astype(object), pd.DataFrame([mean])], ignore_index=True)
+        st.dataframe(q, hide_index=True, width="stretch")
+        with st.expander("Item wording"):
+            st.markdown("\n".join(f"- **sus_q{i}**: {t}" for i, t in enumerate(SUS_ITEMS, 1))
+                        + "\n" + "\n".join(f"- **{k}**: {t}" for k, t in EXTRA_ITEMS.items()))
     buf = io.StringIO()
     rows.to_csv(buf, index=False)
     c1, c2 = st.columns(2)
