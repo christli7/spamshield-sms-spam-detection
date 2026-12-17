@@ -315,11 +315,11 @@ async function icon(Comp, color, size = 256) {
   // ---------- 14. User testing & AI ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Application" });
   sl.addText("User testing plan and responsible AI use", { placeholder: "title" });
-  iconCard(sl, 0.6, 1.4, 6.0, 5.3, ic.clip, C.accent3, "User testing (8–10 people)",
-    "Everyday users (incl. 2+ aged 45+) and students, ~15 min each.\n\n1. Judge 10 messages without the app\n2. Judge them again with the app (4 are deliberate model errors → measures over-trust)\n3. Own messages (optional, nothing stored)\n4. Batch mode\n\nMeasures: task success, time, decisions before vs. after, SUS score, usefulness / trust / explanation clarity.\n\nResults: to be added after the sessions.", "testing");
+  iconCard(sl, 0.6, 1.4, 6.0, 5.3, ic.clip, C.accent3, "User testing (5 students)",
+    "~15 min each, guided inside the app (?mode=test).\n\n1. Judge 10 messages on their own\n2. Judge them again with the app's verdict (4 are deliberate model errors → measures over-trust)\n3. Own message (optional, stored only with consent)\n4. SUS questionnaire\n\nAnswers, times and scores are logged automatically.\n\nResults: to be added after the sessions.", "testing");
   iconCard(sl, 6.85, 1.4, 5.85, 5.3, ic.robot, C.accent2, "How AI (Claude) was used",
     "Scoping, coding, analysis and drafting, all logged in the report.\n\nVerified by: re-running code, smoke tests, scikit-learn metrics, reading every error, numbers inserted from result files.\n\nCaught: a regex that broke “fr33”, a saturated explanation method, an over-mild robustness test, and an AI-drafted log entry that hadn't happened.", "ai");
-  sl.addNotes("User testing will compare people's decisions with and without the app, using ten messages of which four are deliberate model errors, so I can see whether people over-trust the app. I'll measure task success, time and the System Usability Scale. AI was used throughout as an assistant; every output was verified by re-running code and checking numbers against the logs, and the errors it introduced are listed in the report.");
+  sl.addNotes("User testing will compare people's decisions with and without the app, using ten messages of which four are deliberate model errors, so I can see whether people over-trust the app. Five students go through it inside the app, which records their decisions, timings and System Usability Scale answers automatically. AI was used throughout as an assistant; every output was verified by re-running code and checking numbers against the logs, and the errors it introduced are listed in the report.");
 
   // ---------- 15. Takeaways ----------
   pres.addSection({ title: "Conclusion" });

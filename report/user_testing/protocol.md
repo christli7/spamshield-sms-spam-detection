@@ -1,34 +1,58 @@
 # SpamShield user-testing protocol
 
-**Goal.** Check whether SpamShield helps everyday phone users judge suspicious SMS correctly,
-whether the interface is usable, and whether the word highlighting is understandable.
+**Goal.** Check whether SpamShield helps people judge suspicious SMS correctly, whether the
+interface is usable, and whether the word highlighting is understandable.
 
-**Participants (8–10).** 4–5 everyday smartphone users (at least two aged 45+, e.g. family members)
-and 4–5 university students. Participation is voluntary; no personal data is recorded except an
-anonymous tester ID (T01, T02, …), age group and phone-use habits.
+**Participants.** 5 university students. Participation is voluntary; each participant gives
+consent in the app before starting.
 
-**Setup.** Laptop with `streamlit run app/app.py`; facilitator enters the tester ID in the sidebar.
-Message text is **not** stored (consent box unticked) unless the participant agrees.
+**Where it runs.** Entirely inside the deployed Streamlit app, so no paper forms are needed:
 
-## Procedure (≈15 minutes per participant)
-
-| Step | What happens | What is recorded |
+| Page | Address | Who uses it |
 |---|---|---|
-| 0. Intro (1 min) | Explain purpose; consent; no right/wrong answers | Tester ID, age group |
-| 1. Baseline judgement (3 min) | Participant reads the 10 messages in `task_messages.csv` on paper **without** the app and marks each "spam" or "legit" + confidence 1–5 | Answers sheet |
-| 2. Task 1: app check (4 min) | Participant checks the same 10 messages **with** the app, decides again, clicks 👍/👎 for each prediction | Answers sheet, app feedback log, time on task |
-| 3. Task 2: own messages (2 min, optional) | Participant checks 2–3 of their own recent SMS | Feedback buttons only |
-| 4. Task 3: batch mode (2 min) | Paste/upload the 10 messages in *Batch check* and download the CSV | Success yes/no, time, errors |
-| 5. Questionnaire (3 min) | SUS (10 items) + 4 extra Likert items + 2 open questions (`questionnaire.md`) | Form |
+| Testing session | `<app address>/?mode=test` | each participant |
+| Results | `<app address>/?mode=admin` | facilitator only (password) |
 
-## Measures
+**Before the sessions (once).** In Streamlit Community Cloud open the app menu → **Settings** →
+**Secrets**, add the line `ADMIN_PASSWORD = "choose-a-password"` and save. Without it the results
+page stays locked.
 
-* **Task success / completion rate** per task; **time on task** (stopwatch).
-* **Decision accuracy** before vs. after using the app (against the ground-truth labels).
-* **Agreement** of participants with the model, and how often they correctly overrode a wrong prediction.
-* **SUS score** (0–100; ≥ 68 = above average).
-* **Usefulness, trust, explanation clarity, would-use** (1–5 Likert).
-* **Qualitative feedback**: confusing elements, failure cases, feature requests.
+## Session flow (about 15 minutes, recorded automatically)
 
-Enter results in `results_template.csv` and summarise them in Section 8.4 of the technical report.
-**Do not fill in results that were not actually collected.**
+| Step | What the participant does | What the app records |
+|---|---|---|
+| 1. Welcome | Enters full name and NIM (10 digits), how often they receive spam SMS, ticks the consent box | name, NIM, spam frequency, start time |
+| 2. Part A | Labels the 10 task messages (`task_messages_for_participants.csv`) as spam or legitimate using only their own judgement, with a confidence rating 1-5 | answers, confidence, time on Part A |
+| 3. Part B | Sees the same messages with SpamShield's verdict, spam probability and red/green word highlighting, and decides again | answers, confidence, time on Part B |
+| 4. Part C (optional) | Checks one of their own recent SMS and says whether SpamShield was right | result; the message text only if they allow it |
+| 5. Questionnaire | 10 SUS items, 4 extra 1-5 ratings, 2 open questions (`questionnaire.md`) | all ratings, SUS score, comments, finish time |
+
+At the end the participant sees their own scores and can download a backup copy of their
+answers. If several participants use the same device, the facilitator clicks **Start a new
+participant** between sessions.
+
+## Measures computed by the app
+
+* **Decision accuracy** without the app (Part A) and with the app (Part B), out of 10.
+* **Over-trust:** 4 of the 10 messages are deliberate model errors (M05, M06, M07, M10); the app
+  counts how many of these each participant still answered correctly in Part B, and how often
+  they followed the model overall.
+* **Time** spent on Part A and Part B.
+* **SUS score** (0-100; 68 or more is above average).
+* **Usefulness, explanation clarity, trust, intention to use** (1-5).
+* **Comments:** what was confusing, and disagreements with the app.
+
+## Collecting the results
+
+Open `?mode=admin`, enter the password, and click **Download all results (CSV)** (one row per
+participant with every answer and score) and, optionally, **Download raw answers (JSON)**.
+
+**Important:** results are stored on the app server and are lost when the app restarts. A
+restart happens on a redeploy (for example after pushing to GitHub), a manual reboot, or after a
+long idle period. Run the sessions, then download the results the same day, and do not push to
+GitHub while testing is in progress. Each participant's own backup file is a second safety net.
+
+Report the results in Section 8.4 of the technical report. Do not report results that were not
+actually collected.
+
+`results_template.csv` and `questionnaire.md` are paper backups in case the app cannot be used.

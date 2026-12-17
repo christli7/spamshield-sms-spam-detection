@@ -151,6 +151,7 @@ report/      proposal, progress report, technical report, slides, user-testing m
 |---|---|
 | `app/app.py` | The Streamlit app: check a message (verdict, spam probability, safety tip, word-importance highlighting, optional TF-IDF comparison, feedback buttons), batch check of a CSV, and an "About the model" tab. The sidebar holds the threshold and user-testing fields. |
 | `app/model_loader.py` | Loads the final model and vocabulary, runs predictions, and computes the leave-one-word-out explanation in log-odds. |
+| `app/user_testing.py` | User-testing pages. `?mode=test`: guided session for one participant (name, NIM, Part A without the app, Part B with the app, optional own message, SUS questionnaire) that saves every answer and timing. `?mode=admin`: password-protected results page with a summary and CSV/JSON downloads. |
 | `app/requirements.txt` | Minimal packages for the app (used by Streamlit Community Cloud; CPU-only PyTorch). |
 | `app/README.md` | How to run and deploy the app. |
 
@@ -163,11 +164,11 @@ report/      proposal, progress report, technical report, slides, user-testing m
 | `report/technical_report.pdf`, `report/technical_report.docx` | Final technical report (10 sections + appendices). Fill in the user-testing results (Section 8.4) in the Word file. |
 | `report/presentation.pptx`, `report/presentation.pdf` | Final presentation (15 slides with speaker notes) and a PDF copy. |
 | `report/README.md` | Short index of the report folder and how to rebuild the documents. |
-| `report/user_testing/protocol.md` | User-testing procedure: participants, tasks, timing and what is measured. |
+| `report/user_testing/protocol.md` | User-testing procedure: 5 students, the in-app session, what is measured, and how to set the results password and download the results. |
 | `report/user_testing/questionnaire.md` | Post-test questionnaire: the 10 SUS items, 4 extra 1-5 ratings and 2 open questions. |
 | `report/user_testing/task_messages.csv` | The 10 Task 1 messages with ground truth and the model's probability (facilitator copy). |
 | `report/user_testing/task_messages_for_participants.csv` | The same 10 messages without answers (participant copy). |
-| `report/user_testing/results_template.csv` | Empty sheet for recording each participant's results and SUS answers. |
+| `report/user_testing/results_template.csv` | Paper backup sheet for results, only needed if the app cannot be used (the app exports its own CSV). |
 | `report/build/proposal.js`, `progress.js`, `final_report.js` | Generate the proposal, the progress report and the technical report (`final_report.js` combines `report_a.js`, Sections 1-5, and `report_b.js`, Sections 6-10). |
 | `report/build/slides.js` | Generates the PowerPoint presentation. |
 | `report/build/docgen.js`, `references.js` | Shared document layout helpers and the APA reference list. |
@@ -182,7 +183,7 @@ All numbers in the documents are read from `outputs/results/`, not typed by hand
 | File | What it does |
 |---|---|
 | `requirements.txt` | All Python packages for training, experiments and the app. |
-| `.gitignore` | Keeps large or regenerable files out of git (GloVe vectors, non-final checkpoints, caches). |
+| `.gitignore` | Keeps large or regenerable files out of git (GloVe vectors, non-final checkpoints, caches) and keeps user-testing records (names, NIMs) and local secrets private. |
 | `LICENSE` | MIT licence for the code (the dataset keeps its CC BY 4.0 licence). |
 
 ## Quick start

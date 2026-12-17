@@ -13,3 +13,6 @@ outputs/logs/**/test_predictions.csv
 outputs/logs/user_feedback.csv
 report/build/node_modules/
 report/*.docx#
+# user-testing records (names, NIMs) and local secrets
+outputs/logs/user_testing/
+.streamlit/secrets.toml

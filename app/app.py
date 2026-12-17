@@ -106,6 +106,17 @@ det = get_detector()
 baseline = get_baseline()
 card = json.loads(MODEL_CARD.read_text()) if MODEL_CARD.exists() else {}
 
+# user testing: <app address>/?mode=test (participants), ?mode=admin (facilitator results page)
+MODE = st.query_params.get("mode", "")
+if MODE in ("test", "admin"):
+    import user_testing
+
+    if MODE == "test":
+        user_testing.render(det, token_html)
+    else:
+        user_testing.render_admin()
+    st.stop()
+
 # ---------------- sidebar ----------------
 with st.sidebar:
     st.header("⚙️ Settings")

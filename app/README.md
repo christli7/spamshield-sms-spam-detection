@@ -16,3 +16,15 @@ the tester ticks *Store message text*.
 
 **Streamlit Community Cloud:** create an app from this repository with main file `app/app.py`; it installs
 `app/requirements.txt` (CPU-only PyTorch).
+
+## User testing
+
+* `<app address>/?mode=test` starts a guided session for one participant: name and NIM, Part A
+  (10 messages, own judgement), Part B (same messages with SpamShield's verdict), Part C (own
+  message, optional) and the SUS questionnaire. Answers are saved after every step.
+* `<app address>/?mode=admin` is the password-protected results page with a summary and CSV/JSON
+  downloads. Set the password once in Streamlit Cloud under Settings → Secrets:
+  `ADMIN_PASSWORD = "your-password"` (locally: the `ADMIN_PASSWORD` environment variable).
+* Records are written to `outputs/logs/user_testing/` (git-ignored). On Streamlit Cloud they are
+  lost when the app restarts, so download them after the sessions.
+* `user_testing.py` implements both pages; the full procedure is in `report/user_testing/protocol.md`.

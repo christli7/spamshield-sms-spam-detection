@@ -1,6 +1,8 @@
 # Post-test questionnaire
 
-Tester ID: ____   Age group: ☐ <25 ☐ 25–44 ☐ 45–59 ☐ 60+   Receives spam SMS: ☐ rarely ☐ monthly ☐ weekly ☐ daily
+Name: ______________   NIM: __________   Receives spam SMS: ☐ rarely ☐ monthly ☐ weekly ☐ daily
+
+*(Paper backup: the same questions are built into the app at `?mode=test`.)*
 
 ## System Usability Scale (Brooke, 1996): 1 = strongly disagree … 5 = strongly agree
 
