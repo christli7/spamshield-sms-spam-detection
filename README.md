@@ -1,6 +1,6 @@
 # SpamShield: Deep Learning SMS Spam & Scam Detection
 
-**COMP6826001 Deep Learning, Final Project (BINUS University, odd semester 2026/2027)**
+**Deep Learning, Final Project (BINUS University, odd semester 2026/2027)**
 Christopher Li · 2802418992 (individual project)
 
 SpamShield classifies an English SMS message as **spam** or **ham** (legitimate), shows the spam
