@@ -62,7 +62,14 @@ def get_detector() -> SpamDetector:
 
 @st.cache_resource
 def get_baseline():
-    return BaselineDetector(BASELINE_MODEL) if BASELINE_MODEL.exists() else None
+    """Optional comparison model; the app keeps working if it cannot be loaded
+    (e.g. a scikit-learn version that cannot read the saved pipeline)."""
+    if not BASELINE_MODEL.exists():
+        return None
+    try:
+        return BaselineDetector(BASELINE_MODEL)
+    except Exception:  # noqa: BLE001 - any load failure just disables the comparison
+        return None
 
 
 def token_html(expl: list[tuple[str, float, bool]]) -> str:
@@ -106,7 +113,8 @@ with st.sidebar:
                           help="Messages with spam probability ≥ threshold are flagged. Higher = "
                                "fewer false alarms on legitimate SMS but more missed spam.")
     show_expl = st.toggle("Explain prediction (word importance)", value=True)
-    compare = st.toggle("Compare with TF-IDF baseline", value=False, disabled=baseline is None)
+    compare = st.toggle("Compare with TF-IDF baseline", value=False, disabled=baseline is None,
+                        help=None if baseline is not None else "Baseline model could not be loaded.")
     st.divider()
     st.subheader("User testing")
     tester_id = st.text_input("Tester ID (optional)", placeholder="e.g. T03")
@@ -179,7 +187,7 @@ with tab_single:
                 st.dataframe(pd.DataFrame(
                     [{"word": t, "influence (log-odds)": round(w, 2),
                       "direction": "→ spam" if w > 0 else "→ legitimate"} for t, w, _ in top]),
-                    hide_index=True, use_container_width=True)
+                    hide_index=True, width="stretch")
 
         st.markdown("**Was this prediction correct?**")
         f1, f2, _ = st.columns([1, 1, 4])
@@ -224,7 +232,7 @@ with tab_batch:
         m1.metric("Messages", len(res))
         m2.metric("Flagged as spam", n_spam)
         m3.metric("Legitimate", len(res) - n_spam)
-        st.dataframe(res, use_container_width=True, hide_index=True,
+        st.dataframe(res, width="stretch", hide_index=True,
                      column_config={"spam_probability": st.column_config.ProgressColumn(
                          "spam probability", min_value=0.0, max_value=1.0, format="%.2f")})
         buf = io.StringIO()

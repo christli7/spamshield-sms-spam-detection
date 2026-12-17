@@ -3,10 +3,6 @@ from __future__ import annotations
 
 import time
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 import torch
 from sklearn.metrics import (accuracy_score, average_precision_score, confusion_matrix,
@@ -69,6 +65,12 @@ def measure_latency(model, vocab, texts, max_len: int, n: int = 200) -> dict:
 
 
 def plot_confusion(cm, title: str, path, labels=("ham", "spam")) -> None:
+    # imported here so the Streamlit app (which never plots) does not need matplotlib
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
     fig, ax = plt.subplots(figsize=(3.6, 3.2), dpi=160)
     ax.imshow(cm, cmap="Blues")
     for i in range(2):
