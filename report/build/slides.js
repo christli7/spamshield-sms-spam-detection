@@ -310,7 +310,7 @@ async function icon(Comp, color, size = 256) {
     { text: "Single message: ", options: { bold: true } }, { text: "verdict, probability, safety tip, TF-IDF comparison, red/green word importance, 👍/👎 feedback log", options: { breakLine: true } },
     { text: "Batch: ", options: { bold: true } }, { text: "CSV upload or paste → table + download" },
   ], { x: 6.85, y: 5.55, w: 5.85, h: 1.1, fontSize: 13, color: C.text1, margin: 0, valign: "top", isTextBox: true, objectName: "demo notes" });
-  sl.addNotes("Live demo: run 'streamlit run app/app.py'. First paste a prize spam: the verdict, the probability, a safety tip and the word highlighting, where the phone number dominates. Then a normal chat message. Then the batch tab with five messages, including the one-time password, to show the known false alarm honestly. The threshold slider and the feedback buttons are used in user testing.");
+  sl.addNotes("Live demo: run 'streamlit run app/app.py'. First paste a prize spam: the verdict, the probability, a safety tip and the word highlighting, where the phone number dominates. Then a normal chat message. Then the batch tab with five messages, including the one-time password, to show the known false alarm honestly. A separate testing mode of the same app guides students through the user study and logs their answers automatically.");
 
   // ---------- 14. User testing & AI ----------
   sl = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Application" });

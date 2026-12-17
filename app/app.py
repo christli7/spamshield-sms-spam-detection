@@ -127,13 +127,6 @@ with st.sidebar:
     compare = st.toggle("Compare with TF-IDF baseline", value=False, disabled=baseline is None,
                         help=None if baseline is not None else "Baseline model could not be loaded.")
     st.divider()
-    st.subheader("User testing")
-    tester_id = st.text_input("Tester ID (optional)", placeholder="e.g. T03")
-    task_id = st.text_input("Task / scenario (optional)", placeholder="e.g. Task 2")
-    store_text = st.checkbox("Store message text in feedback log", value=False,
-                             help="Off by default for privacy: only the prediction and your "
-                                  "feedback are logged.")
-    st.divider()
     arch = det.config["model"]["arch"]
     st.caption(f"Model: **{card.get('display_name', arch)}** · "
                f"{det.info['params_total']:,} parameters")
@@ -210,12 +203,10 @@ with tab_single:
         if fb:
             log_feedback({
                 "timestamp": datetime.now().isoformat(timespec="seconds"),
-                "tester_id": tester_id, "task_id": task_id,
                 "prediction": "spam" if is_spam else "ham", "spam_probability": round(prob, 4),
-                "threshold": threshold, "feedback": fb,
-                "message_length": len(text), "message": text if store_text else "",
+                "threshold": threshold, "feedback": fb, "message_length": len(text),
             })
-            st.success("Thanks, your feedback was saved for the user-testing log.")
+            st.success("Thanks, your feedback was saved.")
 
 # ---------------- batch ----------------
 with tab_batch:
@@ -279,4 +270,4 @@ with tab_about:
         "are under-represented, so treat results as advice, not a guarantee.\n"
         "- Words never seen in training are treated as unknown; deliberate misspellings "
         "(e.g. *fr33*) can lower the spam probability.\n"
-        "- The app does not store your messages unless you tick the box in the sidebar.")
+        "- The app does not store your messages; the 👍/👎 buttons record only the prediction and your rating.")

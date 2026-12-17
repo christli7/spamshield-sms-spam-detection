@@ -107,8 +107,8 @@ const body = [
   bullet("Run the remaining scenarios E3–E9 and repeat every scenario with seeds 43 and 44; report mean ± standard deviation."),
   bullet("Robustness tests: perturb the test set with leetspeak and typos; check a small set of modern scam/legitimate messages for concept drift."),
   bullet("Error analysis of false positives/negatives; threshold analysis (precision vs. recall trade-off); latency and model-size measurements."),
-  bullet("Select the final model on validation F1 and cost; finish the Streamlit app (single message + word-importance explanation, batch CSV mode, feedback logging)."),
-  bullet("Run user testing (8–10 participants, SUS questionnaire, task success) and write the final technical report."),
+  bullet("Select the final model on validation F1 and cost; finish the Streamlit app (single message + word-importance explanation, batch CSV mode, feedback logging, guided user-testing mode)."),
+  bullet("Run user testing with 5 students inside the app (own judgement vs. with the app, SUS questionnaire; answers logged automatically) and write the final technical report."),
 
   H1("7. AI Usage Log"),
   ...table([

@@ -130,7 +130,7 @@ report/      proposal, progress report, technical report, slides, user-testing m
 
 | File | What it does |
 |---|---|
-| `app/app.py` | The Streamlit app: check a message (verdict, spam probability, safety tip, word-importance highlighting, optional TF-IDF comparison, feedback buttons), batch check of a CSV, and an "About the model" tab. The sidebar holds the threshold and user-testing fields. |
+| `app/app.py` | The Streamlit app: check a message (verdict, spam probability, safety tip, word-importance highlighting, optional TF-IDF comparison, feedback buttons), batch check of a CSV, and an "About the model" tab. The sidebar holds the threshold and display options; user testing runs on separate pages (`app/user_testing.py`). |
 | `app/model_loader.py` | Loads the final model and vocabulary, runs predictions, and computes the leave-one-word-out explanation in log-odds. |
 | `app/user_testing.py` | User-testing pages. `?mode=test`: guided session for one participant (name, NIM, Part A without the app, Part B with the app, optional own message, SUS questionnaire) that saves every answer and timing. `?mode=admin`: password-protected results page with a summary and CSV/JSON downloads. |
 | `app/requirements.txt` | Minimal packages for the app (used by Streamlit Community Cloud; CPU-only PyTorch). |
