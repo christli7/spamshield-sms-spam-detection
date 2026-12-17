@@ -174,14 +174,6 @@ pip install -r requirements.txt
 streamlit run app/app.py                               # uses the committed final model
 ```
 
-The app opens at http://localhost:8501. Tabs: **Check a message** (verdict, probability, word
-importance, optional TF-IDF comparison, feedback buttons), **Batch check (CSV)** and **About the model**.
-The sidebar holds the decision threshold and the user-testing fields (feedback is written to
-`outputs/logs/user_feedback.csv`; message text is stored only if the tester ticks the consent box).
-
-**Deploy on Streamlit Community Cloud:** New app → this repository → main file `app/app.py`
-(dependencies in `app/requirements.txt`, CPU-only PyTorch).
-
 ## Reproduce every result
 
 ```bash
